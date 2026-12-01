@@ -8736,20 +8736,6 @@
     ]
   },
   {
-    "id": "DmcaSensitive",
-    "title": "DmcaSensitive",
-    "iconKey": "DmcaSensitive",
-    "suggestion": "- DmcaSensitive.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DmcaSensitive/DmcaSensitive.list"
-      }
-    ]
-  },
-  {
     "id": "Dmit",
     "title": "DMIT云服务器",
     "iconKey": "Dmit",
@@ -27072,20 +27058,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Viber/Viber.list"
-      }
-    ]
-  },
-  {
-    "id": "VideoCrack",
-    "title": "VideoCrack",
-    "iconKey": "VideoCrack",
-    "suggestion": "- VideoCrack.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VideoCrack/VideoCrack.list"
       }
     ]
   },
