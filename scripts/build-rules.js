@@ -1,14 +1,17 @@
 /**
  * ShadowStore 规则集自动化构建引擎
- * Git Trees truncated 熔断、从 README 真实提取直链杜绝硬编码幽灵链接、配置建议提取与原子写盘
+ * Git Trees truncated 熔断、从 SynlenceRule 索引提取服务与元数据、原子写盘
+ * 规则来源：SynlenceLab/SynlenceRule（main 分支）
  */
 const fs = require('fs');
 const path = require('path');
 const { loadRemoteIcons, getMatchedIcon } = require('./build-icons');
 
-const REPO_OWNER = 'blackmatrix7';
-const REPO_NAME = 'ios_rule_script';
-const RAW_PREFIX = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/master/rule/Shadowrocket`;
+const REPO_OWNER = 'SynlenceLab';
+const REPO_NAME = 'SynlenceRule';
+const REPO_BRANCH = 'main';
+const RAW_PREFIX = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${REPO_BRANCH}/Rules/Shadowrocket`;
+const META_URL = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${REPO_BRANCH}/tools/meta.json`;
 const BATCH_SIZE = 15;
 const MAX_RETRIES = 2;
 
@@ -29,6 +32,21 @@ async function fetchWithRetry(url, options = {}, retries = MAX_RETRIES) {
     }
   }
   return null;
+}
+
+// 服务元数据：小写服务名 -> { chinese_name, icon_url }，源自 SynlenceRule tools/meta.json
+let metaMap = {};
+
+async function loadMeta() {
+  const res = await fetchWithRetry(META_URL);
+  if (!res || !res.ok) {
+    console.warn('⚠️ 元数据拉取失败，中文名与图标将回退到默认逻辑');
+    metaMap = {};
+    return;
+  }
+  const data = await res.json();
+  metaMap = data || {};
+  console.log(`📖 元数据已加载：${Object.keys(metaMap).length} 个服务`);
 }
 
 /**
@@ -57,11 +75,11 @@ function resolveRuleIcon(id, title) {
 }
 
 /**
- * 获取规则目录树
+ * 获取规则服务列表（Shadowrocket 主 .list 文件，排除 _Resolve 变体）
  * 核心优化：增加针对 GitHub Git Trees API 的 truncated 校验
  */
 async function getRulePaths() {
-  const treeUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/master?recursive=1`;
+  const treeUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${REPO_BRANCH}?recursive=1`;
   const res = await fetchWithRetry(treeUrl);
   if (!res || !res.ok) throw new Error(`无法获取目录树: HTTP ${res?.status}`);
   const data = await res.json();
@@ -76,68 +94,31 @@ async function getRulePaths() {
     .filter(
       item =>
         item.type === 'blob' &&
-        item.path.startsWith('rule/Shadowrocket/') &&
-        item.path.endsWith('/README.md')
+        item.path.startsWith('Rules/Shadowrocket/') &&
+        item.path.endsWith('.list') &&
+        !item.path.endsWith('_Resolve.list')
     )
     .map(item => item.path);
 }
 
 /**
- * 解析单个规则的 README
- * 核心优化：从 README 内真实提取 .list 与 _Domain.list 的直链，不再盲猜拼接
+ * 由服务 .list 路径构建规则条目
+ * 标题与图标优先取 SynlenceRule 元数据（tools/meta.json），缺失时回退到服务名与统一图标库；
+ * 规则直链直接由服务名拼接，不再逐条拉取 README 解析
  */
-async function parseRule(readmePath) {
-  const rawUrl = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/master/${readmePath}`;
-  const res = await fetchWithRetry(rawUrl);
-  if (!res || !res.ok) return null;
-  const text = await res.text();
-  const dirName = readmePath.split('/')[2];
+function parseRule(listPath) {
+  const dirName = listPath.split('/')[2];
+  const meta = metaMap[dirName.toLowerCase()] || {};
+  const title = meta.chinese_name || dirName;
+  const suggestion = `- ${dirName}.list 单独使用。`;
+  const mainRuleUrl = `${RAW_PREFIX}/${dirName}/${dirName}.list`;
+  const buttons = [
+    { label: '复制规则集', url: mainRuleUrl }
+  ];
 
-  // 1. 提取规则标题并彻底去除 Emoji 及首尾残留符号
-  const titleMatch = text.match(/#\s*(.+)/);
-  let rawTitle = titleMatch ? titleMatch[1].trim() : dirName;
-  const title = rawTitle
-    .replace(/\p{Extended_Pictographic}/gu, '') // 去除 Unicode Emoji 图标
-    .replace(/^[\s\-_—·|/:：]+|[\s\-_—·|/:：]+$/g, '') // 清除首尾因去除表情残留的连字符、标点与空格
-    .trim() || dirName; // 如果清理后为空则回退使用目录名
-
-  // 2. 提取配置建议（兼容 ##/### 等标题层级，精准截断到下一个标题）
-  const configMatch = text.match(/#{2,4}\s*配置建议([\s\S]*?)(?=\n#{2,4}|$)/);
-  let suggestion = '';
-  let suggestionRaw = '';
-  if (configMatch) {
-    suggestionRaw = configMatch[1];
-    suggestion = suggestionRaw
-      .split('\n')
-      .map(line => line.trim())
-      .filter(line => line.length > 0 && !line.includes('_Resolve.list'))
-      .join('\n');
-  }
-
-  // 3. 提取直链与生成按钮
-  const buttons = [];
-  // 提取主规则直链（.list）
-  const mainListRegex = new RegExp(`(https?:\\/\\/[^\\s)\\]\"'<>]+\\/${dirName}\\.list)`, 'i');
-  const mainListMatch = text.match(mainListRegex);
-  const mainRuleUrl = mainListMatch ? mainListMatch[1].trim() : `${RAW_PREFIX}/${dirName}/${dirName}.list`;
-  buttons.push({ label: '复制规则集', url: mainRuleUrl });
-
-  // 提取域名集直链（_Domain.list）
-  const isCombined = suggestionRaw.includes('_Domain.list') && /共同使用|配合使用|搭配使用/.test(suggestionRaw);
-  if (isCombined) {
-    const domainListRegex = new RegExp(`(https?:\\/\\/[^\\s)\\]\"'<>]+\\/${dirName}_Domain\\.list)`, 'i');
-    const domainListMatch = text.match(domainListRegex);
-    const domainRuleUrl = domainListMatch ? domainListMatch[1].trim() : `${RAW_PREFIX}/${dirName}/${dirName}_Domain.list`;
-    buttons.push({ label: '复制域名集', url: domainRuleUrl });
-  }
-
-  // 4. 提取图标
-  const iconMatch = text.match(/!\[.*?\]\((https?:\/\/.*?\.(?:png\vert{}jpg\vert{}jpeg\vert{}svg\vert{}webp).*?)\)/i);
-  const readmeIcon = iconMatch ? iconMatch[1].trim() : '';
-
-  // 优先使用统一图标库匹配；匹配不到才回退 README 原图标
+  // 图标：元数据 icon_url 优先，匹配不到再用统一图标库
   const resolvedIcon = resolveRuleIcon(dirName, title);
-  const icon = resolvedIcon.icon || readmeIcon;
+  const icon = meta.icon_url || resolvedIcon.icon || '';
 
   return {
     id: dirName,
@@ -145,23 +126,24 @@ async function parseRule(readmePath) {
     iconKey: resolvedIcon.iconKey || dirName,
     suggestion,
     icon,
-    isCombined,
+    isCombined: false,
     buttons
   };
 }
 
 async function main() {
-  console.log('🚀 开始获取 Blackmatrix7 规则列表...');
+  console.log('🚀 开始获取 SynlenceRule 规则列表...');
   const paths = await getRulePaths();
-  console.log(`📦 共发现 ${paths.length} 个规则 README，开始批量解析...`);
+  console.log(`📦 共发现 ${paths.length} 个规则，开始构建...`);
 
-  // 加载统一图标库
+  // 加载统一图标库与 SynlenceRule 元数据
   await loadRemoteIcons();
+  await loadMeta();
 
   const results = [];
   for (let i = 0; i < paths.length; i += BATCH_SIZE) {
     const batch = paths.slice(i, i + BATCH_SIZE);
-    const batchData = await Promise.all(batch.map(p => parseRule(p)));
+    const batchData = batch.map(p => parseRule(p));
     results.push(...batchData.filter(Boolean));
     process.stdout.write(`\r⏳ 进度: ${Math.min(i + BATCH_SIZE, paths.length)} / ${paths.length}`);
   }
