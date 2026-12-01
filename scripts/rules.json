@@ -994,20 +994,6 @@
     ]
   },
   {
-    "id": "AdGuardSDNSFilter",
-    "title": "AdGuard DNS Filter",
-    "iconKey": "AdGuardSDNSFilter",
-    "suggestion": "- AdGuardSDNSFilter.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/f4/0437f436-c0d7-f574-677b-bb0d25ba936b/default-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AdGuardSDNSFilter/AdGuardSDNSFilter.list"
-      }
-    ]
-  },
-  {
     "id": "Adblock",
     "title": "Adblock",
     "iconKey": "Adblock",
@@ -1064,20 +1050,6 @@
     ]
   },
   {
-    "id": "Adguard",
-    "title": "AdGuard 广告拦截与隐私保护",
-    "iconKey": "Adguard",
-    "suggestion": "- Adguard.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/cf/7d/27cf7df4-509a-5205-3e16-ae306d432d57/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Adguard/Adguard.list"
-      }
-    ]
-  },
-  {
     "id": "Adidas",
     "title": "阿迪达斯",
     "iconKey": "Adidas",
@@ -1130,62 +1102,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AdobeActivation/AdobeActivation.list"
-      }
-    ]
-  },
-  {
-    "id": "Advertising",
-    "title": "去广告",
-    "iconKey": "Advertising",
-    "suggestion": "- Advertising.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/f4/0437f436-c0d7-f574-677b-bb0d25ba936b/default-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Advertising/Advertising.list"
-      }
-    ]
-  },
-  {
-    "id": "AdvertisingLite",
-    "title": "去广告精简版",
-    "iconKey": "AdvertisingLite",
-    "suggestion": "- AdvertisingLite.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/f4/0437f436-c0d7-f574-677b-bb0d25ba936b/default-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AdvertisingLite/AdvertisingLite.list"
-      }
-    ]
-  },
-  {
-    "id": "AdvertisingMiTV",
-    "title": "小米电视广告",
-    "iconKey": "小米电视广告",
-    "suggestion": "- AdvertisingMiTV.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/58/f7/4f58f727-c2dd-9caf-75bd-4a86cd1c44d6/AppIcon-0-1x_U007emarketing-0-6-0-0-85-220-0.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AdvertisingMiTV/AdvertisingMiTV.list"
-      }
-    ]
-  },
-  {
-    "id": "AdvertisingTest",
-    "title": "AdvertisingTest",
-    "iconKey": "AdvertisingTest",
-    "suggestion": "- AdvertisingTest.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/TES.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AdvertisingTest/AdvertisingTest.list"
       }
     ]
   },
@@ -1474,7 +1390,7 @@
     "title": "Amap",
     "iconKey": "Amap",
     "suggestion": "- Amap.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
     "isCombined": false,
     "buttons": [
       {
@@ -1858,6 +1774,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Apns/Apns.list"
+      }
+    ]
+  },
+  {
+    "id": "AppActivation",
+    "title": "AppActivation",
+    "iconKey": "AppActivation",
+    "suggestion": "- AppActivation.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AppActivation/AppActivation.list"
       }
     ]
   },
@@ -3524,20 +3454,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Blizzard/Blizzard.list"
-      }
-    ]
-  },
-  {
-    "id": "BlockHttpDNS",
-    "title": "BlockHttpDNS",
-    "iconKey": "BlockHttpDNS",
-    "suggestion": "- BlockHttpDNS.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/1024px/HTTPDNS.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BlockHttpDNS/BlockHttpDNS.list"
       }
     ]
   },
@@ -6948,7 +6864,7 @@
     "title": "Chinaonekeylogin",
     "iconKey": "Chinaonekeylogin",
     "suggestion": "- Chinaonekeylogin.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OneKey.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
     "isCombined": false,
     "buttons": [
       {
@@ -7900,7 +7816,7 @@
     "title": "Ctrip",
     "iconKey": "Ctrip",
     "suggestion": "- Ctrip.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Ctrip.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/ctrip.png",
     "isCombined": false,
     "buttons": [
       {
@@ -8166,7 +8082,7 @@
     "title": "红马传媒(大麦网)",
     "iconKey": "DaMai",
     "suggestion": "- DaMai.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Damai.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/damai.png",
     "isCombined": false,
     "buttons": [
       {
@@ -8820,6 +8736,20 @@
     ]
   },
   {
+    "id": "DmcaSensitive",
+    "title": "DmcaSensitive",
+    "iconKey": "DmcaSensitive",
+    "suggestion": "- DmcaSensitive.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DmcaSensitive/DmcaSensitive.list"
+      }
+    ]
+  },
+  {
     "id": "Dmit",
     "title": "DMIT云服务器",
     "iconKey": "Dmit",
@@ -9226,6 +9156,20 @@
     ]
   },
   {
+    "id": "Duyoukeji",
+    "title": "Duyoukeji",
+    "iconKey": "Duyoukeji",
+    "suggestion": "- Duyoukeji.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Duyoukeji/Duyoukeji.list"
+      }
+    ]
+  },
+  {
     "id": "Dw",
     "title": "Dw",
     "iconKey": "Dw",
@@ -9446,20 +9390,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EastMoney/EastMoney.list"
-      }
-    ]
-  },
-  {
-    "id": "EasyPrivacy",
-    "title": "EasyPrivacy",
-    "iconKey": "EasyPrivacy",
-    "suggestion": "- EasyPrivacy.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EasyPrivacy/EasyPrivacy.list"
       }
     ]
   },
@@ -12222,6 +12152,20 @@
     ]
   },
   {
+    "id": "GovernmentCn",
+    "title": "GovernmentCn",
+    "iconKey": "GovernmentCn",
+    "suggestion": "- GovernmentCn.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GovernmentCn/GovernmentCn.list"
+      }
+    ]
+  },
+  {
     "id": "Gracg",
     "title": "Gracg插画",
     "iconKey": "Gracg",
@@ -12964,20 +12908,6 @@
     ]
   },
   {
-    "id": "Hijacking",
-    "title": "反劫持",
-    "iconKey": "Hijacking",
-    "suggestion": "- Hijacking.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Hijacking/Hijacking.list"
-      }
-    ]
-  },
-  {
     "id": "Hikvision",
     "title": "海康威视",
     "iconKey": "Hikvision",
@@ -13584,7 +13514,7 @@
     "title": "湖畔直播",
     "iconKey": "Hupun",
     "suggestion": "- Hupun.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/HUPU.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/hupu.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15708,11 +15638,25 @@
     ]
   },
   {
+    "id": "Kugou&kuwo",
+    "title": "Kugou&kuwo",
+    "iconKey": "Kugou&kuwo",
+    "suggestion": "- Kugou&kuwo.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kugou.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Kugou&kuwo/Kugou&kuwo.list"
+      }
+    ]
+  },
+  {
     "id": "Kugou",
     "title": "Kugou",
     "iconKey": "Kugou",
     "suggestion": "- Kugou.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/KuGou.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kugou.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15754,7 +15698,7 @@
     "title": "Kuwo",
     "iconKey": "Kuwo",
     "suggestion": "- Kuwo.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Kuwo.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kuwo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15970,6 +15914,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Lan/Lan.list"
+      }
+    ]
+  },
+  {
+    "id": "LanSpecialApps",
+    "title": "LanSpecialApps",
+    "iconKey": "LanSpecialApps",
+    "suggestion": "- LanSpecialApps.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LanSpecialApps/LanSpecialApps.list"
       }
     ]
   },
@@ -16576,6 +16534,20 @@
     ]
   },
   {
+    "id": "LocalLan",
+    "title": "LocalLan",
+    "iconKey": "LocalLan",
+    "suggestion": "- LocalLan.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Googlevoice.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LocalLan/LocalLan.list"
+      }
+    ]
+  },
+  {
     "id": "Localbitcoins",
     "title": "LocalBitcoins",
     "iconKey": "Localbitcoins",
@@ -16852,20 +16824,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MH/MH.list"
-      }
-    ]
-  },
-  {
-    "id": "MIUIPrivacy",
-    "title": "MIUIPrivacy",
-    "iconKey": "MIUIPrivacy",
-    "suggestion": "- MIUIPrivacy.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MIUIPrivacy/MIUIPrivacy.list"
       }
     ]
   },
@@ -17808,20 +17766,6 @@
     ]
   },
   {
-    "id": "Migu",
-    "title": "咪咕",
-    "iconKey": "Migu",
-    "suggestion": "- Migu.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/21/4a/e0214ae4-7d5b-57d1-ac84-4f5a46b146d8/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Migu/Migu.list"
-      }
-    ]
-  },
-  {
     "id": "Mihoyo",
     "title": "Mihoyo",
     "iconKey": "Mihoyo",
@@ -17916,6 +17860,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MingLueZhaoHui/MingLueZhaoHui.list"
+      }
+    ]
+  },
+  {
+    "id": "Mingfuyun",
+    "title": "Mingfuyun",
+    "iconKey": "Mingfuyun",
+    "suggestion": "- Mingfuyun.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Mingfuyun/Mingfuyun.list"
       }
     ]
   },
@@ -18168,6 +18126,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Monotype/Monotype.list"
+      }
+    ]
+  },
+  {
+    "id": "Moonshot",
+    "title": "Moonshot",
+    "iconKey": "Moonshot",
+    "suggestion": "- Moonshot.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Moonshot/Moonshot.list"
       }
     ]
   },
@@ -19534,7 +19506,7 @@
     "title": "OKX交易所",
     "iconKey": "OKX",
     "suggestion": "- OKX.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OKX.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/okx.png",
     "isCombined": false,
     "buttons": [
       {
@@ -20552,20 +20524,6 @@
     ]
   },
   {
-    "id": "Peacock",
-    "title": "Peacock",
-    "iconKey": "Peacock",
-    "suggestion": "- Peacock.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Peacock/Peacock.list"
-      }
-    ]
-  },
-  {
     "id": "Pearson",
     "title": "培生教育",
     "iconKey": "Pearson",
@@ -20850,7 +20808,7 @@
     "title": "Pixiv",
     "iconKey": "Pixiv",
     "suggestion": "- Pixiv.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/pixiv.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pixiv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21136,20 +21094,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PrimeVideo/PrimeVideo.list"
-      }
-    ]
-  },
-  {
-    "id": "Privacy",
-    "title": "隐私保护",
-    "iconKey": "Privacy",
-    "suggestion": "- Privacy.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/0c/fb/2d0cfb07-13d5-2dec-8caa-2148290633b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Privacy/Privacy.list"
       }
     ]
   },
@@ -23422,20 +23366,6 @@
     ]
   },
   {
-    "id": "Siri",
-    "title": "Siri",
-    "iconKey": "Siri",
-    "suggestion": "- Siri.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Siri/Siri.list"
-      }
-    ]
-  },
-  {
     "id": "Sitepoint",
     "title": "SitePoint",
     "iconKey": "Sitepoint",
@@ -25064,7 +24994,7 @@
     "title": "Talkatone",
     "iconKey": "Talkatone",
     "suggestion": "- Talkatone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Talkatone.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/talkatone.png",
     "isCombined": false,
     "buttons": [
       {
@@ -25196,6 +25126,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Teamspeak/Teamspeak.list"
+      }
+    ]
+  },
+  {
+    "id": "TeamviewerCidr",
+    "title": "TeamviewerCidr",
+    "iconKey": "TeamviewerCidr",
+    "suggestion": "- TeamviewerCidr.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/TeamViewer.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TeamviewerCidr/TeamviewerCidr.list"
       }
     ]
   },
@@ -25806,7 +25750,7 @@
     "title": "TikTok",
     "iconKey": "TikTok",
     "suggestion": "- TikTok.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/TikTok.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/TikTok.png",
     "isCombined": false,
     "buttons": [
       {
@@ -27146,6 +27090,20 @@
     ]
   },
   {
+    "id": "VideoCrack",
+    "title": "VideoCrack",
+    "iconKey": "VideoCrack",
+    "suggestion": "- VideoCrack.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VideoCrack/VideoCrack.list"
+      }
+    ]
+  },
+  {
     "id": "VidolTV",
     "title": "Vidol TV",
     "iconKey": "VidolTV",
@@ -27570,7 +27528,7 @@
     "title": "Walmart",
     "iconKey": "Walmart",
     "suggestion": "- Walmart.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
     "isCombined": false,
     "buttons": [
       {
@@ -27874,20 +27832,6 @@
     ]
   },
   {
-    "id": "Weibo",
-    "title": "微博",
-    "iconKey": "Weibo",
-    "suggestion": "- Weibo.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/8c/9d/588c9d63-0920-4edf-9d41-d2b1c3eee3eb/WeiboAppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Weibo/Weibo.list"
-      }
-    ]
-  },
-  {
     "id": "Weiphone",
     "title": "威锋网",
     "iconKey": "Weiphone",
@@ -28052,20 +27996,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Wikipedia/Wikipedia.list"
-      }
-    ]
-  },
-  {
-    "id": "WildRift",
-    "title": "英雄联盟手游",
-    "iconKey": "WildRift",
-    "suggestion": "- WildRift.list 单独使用。",
-    "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/ad/42/68ad422e-6b7c-ca58-99d3-01609194c3de/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/WildRift/WildRift.list"
       }
     ]
   },
@@ -28280,6 +28210,20 @@
     ]
   },
   {
+    "id": "Woyingwangluo",
+    "title": "Woyingwangluo",
+    "iconKey": "Woyingwangluo",
+    "suggestion": "- Woyingwangluo.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Woyingwangluo/Woyingwangluo.list"
+      }
+    ]
+  },
+  {
     "id": "Wps",
     "title": "WPS Office",
     "iconKey": "Wps",
@@ -28486,20 +28430,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Xhamster/Xhamster.list"
-      }
-    ]
-  },
-  {
-    "id": "XiamiMusic",
-    "title": "虾米音乐",
-    "iconKey": "XiamiMusic",
-    "suggestion": "- XiamiMusic.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/XiamiMusic/XiamiMusic.list"
       }
     ]
   },
@@ -29064,6 +28994,20 @@
     ]
   },
   {
+    "id": "Youku&tudou",
+    "title": "Youku&tudou",
+    "iconKey": "Youku&tudou",
+    "suggestion": "- Youku&tudou.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/youku.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Youku&tudou/Youku&tudou.list"
+      }
+    ]
+  },
+  {
     "id": "Youku",
     "title": "优酷",
     "iconKey": "Youku",
@@ -29512,20 +29456,6 @@
     ]
   },
   {
-    "id": "ZhihuAds",
-    "title": "ZhihuAds",
-    "iconKey": "ZhihuAds",
-    "suggestion": "- ZhihuAds.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ads.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZhihuAds/ZhihuAds.list"
-      }
-    ]
-  },
-  {
     "id": "Zhimeishe",
     "title": "Zhimeishe",
     "iconKey": "Zhimeishe",
@@ -29592,6 +29522,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZhongYuanYiShang/ZhongYuanYiShang.list"
+      }
+    ]
+  },
+  {
+    "id": "Zhonghuzhian",
+    "title": "Zhonghuzhian",
+    "iconKey": "Zhonghuzhian",
+    "suggestion": "- Zhonghuzhian.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Zhonghuzhian/Zhonghuzhian.list"
       }
     ]
   },
