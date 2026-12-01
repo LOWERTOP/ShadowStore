@@ -21224,20 +21224,6 @@
     ]
   },
   {
-    "id": "ProxyLite",
-    "title": "ProxyLite",
-    "iconKey": "ProxyLite",
-    "suggestion": "- ProxyLite.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Proxy.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ProxyLite/ProxyLite.list"
-      }
-    ]
-  },
-  {
     "id": "Proxygfwlist",
     "title": "Proxygfwlist",
     "iconKey": "Proxygfwlist",
