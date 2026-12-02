@@ -33,7 +33,7 @@
   * [fmz200/wool_scripts](https://github.com/fmz200/wool_scripts)
   * [Reukix/ukix](https://github.com/Reukix/ukix/tree/main/Script)
   * [zirawell/R-Store](https://github.com/zirawell/R-Store)
-  * [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)
+  * [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule)
 
 ## 权利声明
 
