@@ -504,48 +504,6 @@
     ]
   },
   {
-    "id": "AD",
-    "title": "AD",
-    "iconKey": "AD",
-    "suggestion": "- AD.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ad.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AD/AD.list"
-      }
-    ]
-  },
-  {
-    "id": "AE",
-    "title": "AE",
-    "iconKey": "AE",
-    "suggestion": "- AE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AE/AE.list"
-      }
-    ]
-  },
-  {
-    "id": "AF",
-    "title": "AF",
-    "iconKey": "AF",
-    "suggestion": "- AF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AF/AF.list"
-      }
-    ]
-  },
-  {
     "id": "AFP",
     "title": "法新社",
     "iconKey": "AFP",
@@ -556,20 +514,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AFP/AFP.list"
-      }
-    ]
-  },
-  {
-    "id": "AG",
-    "title": "AG",
-    "iconKey": "AG",
-    "suggestion": "- AG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AG/AG.list"
       }
     ]
   },
@@ -588,20 +532,6 @@
     ]
   },
   {
-    "id": "AL",
-    "title": "AL",
-    "iconKey": "AL",
-    "suggestion": "- AL.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/AL.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AL/AL.list"
-      }
-    ]
-  },
-  {
     "id": "ALJazeera",
     "title": "半岛电视台",
     "iconKey": "ALJazeera",
@@ -612,20 +542,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ALJazeera/ALJazeera.list"
-      }
-    ]
-  },
-  {
-    "id": "AM",
-    "title": "AM",
-    "iconKey": "AM",
-    "suggestion": "- AM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AM/AM.list"
       }
     ]
   },
@@ -658,20 +574,6 @@
     ]
   },
   {
-    "id": "AO",
-    "title": "AO",
-    "iconKey": "AO",
-    "suggestion": "- AO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AO/AO.list"
-      }
-    ]
-  },
-  {
     "id": "AOL",
     "title": "AOL",
     "iconKey": "AOL",
@@ -700,62 +602,6 @@
     ]
   },
   {
-    "id": "AQ",
-    "title": "AQ",
-    "iconKey": "AQ",
-    "suggestion": "- AQ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AQ/AQ.list"
-      }
-    ]
-  },
-  {
-    "id": "AR",
-    "title": "AR",
-    "iconKey": "AR",
-    "suggestion": "- AR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AR/AR.list"
-      }
-    ]
-  },
-  {
-    "id": "AS",
-    "title": "AS",
-    "iconKey": "AS",
-    "suggestion": "- AS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AS/AS.list"
-      }
-    ]
-  },
-  {
-    "id": "AT",
-    "title": "AT",
-    "iconKey": "AT",
-    "suggestion": "- AT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AT/AT.list"
-      }
-    ]
-  },
-  {
     "id": "ATTWatchTV",
     "title": "AT&T WatchTV",
     "iconKey": "ATTWatchTV",
@@ -766,62 +612,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ATTWatchTV/ATTWatchTV.list"
-      }
-    ]
-  },
-  {
-    "id": "AU",
-    "title": "AU",
-    "iconKey": "AU",
-    "suggestion": "- AU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AU/AU.list"
-      }
-    ]
-  },
-  {
-    "id": "AW",
-    "title": "AW",
-    "iconKey": "AW",
-    "suggestion": "- AW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AW/AW.list"
-      }
-    ]
-  },
-  {
-    "id": "AX",
-    "title": "AX",
-    "iconKey": "AX",
-    "suggestion": "- AX.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AX/AX.list"
-      }
-    ]
-  },
-  {
-    "id": "AZ",
-    "title": "AZ",
-    "iconKey": "AZ",
-    "suggestion": "- AZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AZ/AZ.list"
       }
     ]
   },
@@ -1362,7 +1152,7 @@
     "title": "Amap",
     "iconKey": "Amap",
     "suggestion": "- Amap.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
     "isCombined": false,
     "buttons": [
       {
@@ -2002,20 +1792,6 @@
     ]
   },
   {
-    "id": "AppleTvplus",
-    "title": "AppleTvplus",
-    "iconKey": "AppleTvplus",
-    "suggestion": "- AppleTvplus.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Apple_01.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/AppleTvplus/AppleTvplus.list"
-      }
-    ]
-  },
-  {
     "id": "AppleUpdate",
     "title": "Apple 更新服务",
     "iconKey": "AppleUpdate",
@@ -2436,34 +2212,6 @@
     ]
   },
   {
-    "id": "BA",
-    "title": "BA",
-    "iconKey": "BA",
-    "suggestion": "- BA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BA/BA.list"
-      }
-    ]
-  },
-  {
-    "id": "BB",
-    "title": "BB",
-    "iconKey": "BB",
-    "suggestion": "- BB.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BB/BB.list"
-      }
-    ]
-  },
-  {
     "id": "BBC",
     "title": "BBC",
     "iconKey": "BBC",
@@ -2478,132 +2226,6 @@
     ]
   },
   {
-    "id": "BD",
-    "title": "BD",
-    "iconKey": "BD",
-    "suggestion": "- BD.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BD/BD.list"
-      }
-    ]
-  },
-  {
-    "id": "BE",
-    "title": "BE",
-    "iconKey": "BE",
-    "suggestion": "- BE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BE/BE.list"
-      }
-    ]
-  },
-  {
-    "id": "BF",
-    "title": "BF",
-    "iconKey": "BF",
-    "suggestion": "- BF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BF/BF.list"
-      }
-    ]
-  },
-  {
-    "id": "BG",
-    "title": "BG",
-    "iconKey": "BG",
-    "suggestion": "- BG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BG/BG.list"
-      }
-    ]
-  },
-  {
-    "id": "BH",
-    "title": "BH",
-    "iconKey": "BH",
-    "suggestion": "- BH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BH/BH.list"
-      }
-    ]
-  },
-  {
-    "id": "BI",
-    "title": "BI",
-    "iconKey": "BI",
-    "suggestion": "- BI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BI/BI.list"
-      }
-    ]
-  },
-  {
-    "id": "BJ",
-    "title": "BJ",
-    "iconKey": "BJ",
-    "suggestion": "- BJ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BJ/BJ.list"
-      }
-    ]
-  },
-  {
-    "id": "BL",
-    "title": "BL",
-    "iconKey": "BL",
-    "suggestion": "- BL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BL/BL.list"
-      }
-    ]
-  },
-  {
-    "id": "BM",
-    "title": "BM",
-    "iconKey": "BM",
-    "suggestion": "- BM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BM/BM.list"
-      }
-    ]
-  },
-  {
     "id": "BMW",
     "title": "宝马",
     "iconKey": "BMW",
@@ -2614,34 +2236,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BMW/BMW.list"
-      }
-    ]
-  },
-  {
-    "id": "BN",
-    "title": "BN",
-    "iconKey": "BN",
-    "suggestion": "- BN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BN/BN.list"
-      }
-    ]
-  },
-  {
-    "id": "BO",
-    "title": "BO",
-    "iconKey": "BO",
-    "suggestion": "- BO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BO/BO.list"
       }
     ]
   },
@@ -2670,118 +2264,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BOCOM/BOCOM.list"
-      }
-    ]
-  },
-  {
-    "id": "BQ",
-    "title": "BQ",
-    "iconKey": "BQ",
-    "suggestion": "- BQ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BQ/BQ.list"
-      }
-    ]
-  },
-  {
-    "id": "BR",
-    "title": "BR",
-    "iconKey": "BR",
-    "suggestion": "- BR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BR/BR.list"
-      }
-    ]
-  },
-  {
-    "id": "BS",
-    "title": "BS",
-    "iconKey": "BS",
-    "suggestion": "- BS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BS/BS.list"
-      }
-    ]
-  },
-  {
-    "id": "BT",
-    "title": "BT",
-    "iconKey": "BT",
-    "suggestion": "- BT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BT/BT.list"
-      }
-    ]
-  },
-  {
-    "id": "BV",
-    "title": "BV",
-    "iconKey": "BV",
-    "suggestion": "- BV.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BV/BV.list"
-      }
-    ]
-  },
-  {
-    "id": "BW",
-    "title": "BW",
-    "iconKey": "BW",
-    "suggestion": "- BW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BW/BW.list"
-      }
-    ]
-  },
-  {
-    "id": "BY",
-    "title": "BY",
-    "iconKey": "BY",
-    "suggestion": "- BY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BY/BY.list"
-      }
-    ]
-  },
-  {
-    "id": "BZ",
-    "title": "BZ",
-    "iconKey": "BZ",
-    "suggestion": "- BZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/BZ/BZ.list"
       }
     ]
   },
@@ -3934,20 +3416,6 @@
     ]
   },
   {
-    "id": "CA",
-    "title": "CA",
-    "iconKey": "CA",
-    "suggestion": "- CA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CA/CA.list"
-      }
-    ]
-  },
-  {
     "id": "CAS",
     "title": "CA证书机构",
     "iconKey": "CAS",
@@ -3976,20 +3444,6 @@
     ]
   },
   {
-    "id": "CC",
-    "title": "CC",
-    "iconKey": "CC",
-    "suggestion": "- CC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CC/CC.list"
-      }
-    ]
-  },
-  {
     "id": "CCB",
     "title": "建设银行",
     "iconKey": "CCB",
@@ -4014,20 +3468,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CCTV/CCTV.list"
-      }
-    ]
-  },
-  {
-    "id": "CD",
-    "title": "CD",
-    "iconKey": "CD",
-    "suggestion": "- CD.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CD/CD.list"
       }
     ]
   },
@@ -4074,34 +3514,6 @@
     ]
   },
   {
-    "id": "CF",
-    "title": "CF",
-    "iconKey": "CF",
-    "suggestion": "- CF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CF/CF.list"
-      }
-    ]
-  },
-  {
-    "id": "CG",
-    "title": "CG",
-    "iconKey": "CG",
-    "suggestion": "- CG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CG/CG.list"
-      }
-    ]
-  },
-  {
     "id": "CGB",
     "title": "广发银行",
     "iconKey": "CGB",
@@ -4112,20 +3524,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CGB/CGB.list"
-      }
-    ]
-  },
-  {
-    "id": "CH",
-    "title": "CH",
-    "iconKey": "CH",
-    "suggestion": "- CH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CH/CH.list"
       }
     ]
   },
@@ -4144,20 +3542,6 @@
     ]
   },
   {
-    "id": "CI",
-    "title": "CI",
-    "iconKey": "CI",
-    "suggestion": "- CI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CI/CI.list"
-      }
-    ]
-  },
-  {
     "id": "CIBN",
     "title": "CIBN互联网电视",
     "iconKey": "CIBN",
@@ -4172,20 +3556,6 @@
     ]
   },
   {
-    "id": "CK",
-    "title": "CK",
-    "iconKey": "CK",
-    "suggestion": "- CK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CK/CK.list"
-      }
-    ]
-  },
-  {
     "id": "CKJR",
     "title": "创客匠人",
     "iconKey": "CKJR",
@@ -4196,34 +3566,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CKJR/CKJR.list"
-      }
-    ]
-  },
-  {
-    "id": "CL",
-    "title": "CL",
-    "iconKey": "CL",
-    "suggestion": "- CL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CL/CL.list"
-      }
-    ]
-  },
-  {
-    "id": "CM",
-    "title": "CM",
-    "iconKey": "CM",
-    "suggestion": "- CM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CM/CM.list"
       }
     ]
   },
@@ -4298,34 +3640,6 @@
     ]
   },
   {
-    "id": "CO",
-    "title": "CO",
-    "iconKey": "CO",
-    "suggestion": "- CO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CO/CO.list"
-      }
-    ]
-  },
-  {
-    "id": "CR",
-    "title": "CR",
-    "iconKey": "CR",
-    "suggestion": "- CR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CR/CR.list"
-      }
-    ]
-  },
-  {
     "id": "CSDN",
     "title": "CSDN",
     "iconKey": "CSDN",
@@ -4354,48 +3668,6 @@
     ]
   },
   {
-    "id": "CU",
-    "title": "CU",
-    "iconKey": "CU",
-    "suggestion": "- CU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CU/CU.list"
-      }
-    ]
-  },
-  {
-    "id": "CV",
-    "title": "CV",
-    "iconKey": "CV",
-    "suggestion": "- CV.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CV/CV.list"
-      }
-    ]
-  },
-  {
-    "id": "CW",
-    "title": "CW",
-    "iconKey": "CW",
-    "suggestion": "- CW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CW/CW.list"
-      }
-    ]
-  },
-  {
     "id": "CWSeed",
     "title": "CW Seed",
     "iconKey": "CWSeed",
@@ -4406,48 +3678,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CWSeed/CWSeed.list"
-      }
-    ]
-  },
-  {
-    "id": "CX",
-    "title": "CX",
-    "iconKey": "CX",
-    "suggestion": "- CX.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CX/CX.list"
-      }
-    ]
-  },
-  {
-    "id": "CY",
-    "title": "CY",
-    "iconKey": "CY",
-    "suggestion": "- CY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CY/CY.list"
-      }
-    ]
-  },
-  {
-    "id": "CZ",
-    "title": "CZ",
-    "iconKey": "CZ",
-    "suggestion": "- CZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CZ/CZ.list"
       }
     ]
   },
@@ -6706,20 +5936,6 @@
     ]
   },
   {
-    "id": "ChinaTest",
-    "title": "ChinaTest",
-    "iconKey": "ChinaTest",
-    "suggestion": "- ChinaTest.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/TES.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ChinaTest/ChinaTest.list"
-      }
-    ]
-  },
-  {
     "id": "ChinaUnicom",
     "title": "中国联通",
     "iconKey": "ChinaUnicom",
@@ -6766,7 +5982,7 @@
     "title": "Chinaonekeylogin",
     "iconKey": "Chinaonekeylogin",
     "suggestion": "- Chinaonekeylogin.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OneKey.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
     "isCombined": false,
     "buttons": [
       {
@@ -7718,7 +6934,7 @@
     "title": "Ctrip",
     "iconKey": "Ctrip",
     "suggestion": "- Ctrip.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Ctrip.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/ctrip.png",
     "isCombined": false,
     "buttons": [
       {
@@ -7868,62 +7084,6 @@
     ]
   },
   {
-    "id": "DE",
-    "title": "DE",
-    "iconKey": "DE",
-    "suggestion": "- DE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DE/DE.list"
-      }
-    ]
-  },
-  {
-    "id": "DJ",
-    "title": "DJ",
-    "iconKey": "DJ",
-    "suggestion": "- DJ.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/DJ.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DJ/DJ.list"
-      }
-    ]
-  },
-  {
-    "id": "DK",
-    "title": "DK",
-    "iconKey": "DK",
-    "suggestion": "- DK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DK/DK.list"
-      }
-    ]
-  },
-  {
-    "id": "DM",
-    "title": "DM",
-    "iconKey": "DM",
-    "suggestion": "- DM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DM/DM.list"
-      }
-    ]
-  },
-  {
     "id": "DMM",
     "title": "DMM",
     "iconKey": "DMM",
@@ -7952,39 +7112,11 @@
     ]
   },
   {
-    "id": "DO",
-    "title": "DO",
-    "iconKey": "DO",
-    "suggestion": "- DO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DO/DO.list"
-      }
-    ]
-  },
-  {
-    "id": "DZ",
-    "title": "DZ",
-    "iconKey": "DZ",
-    "suggestion": "- DZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DZ/DZ.list"
-      }
-    ]
-  },
-  {
     "id": "DaMai",
     "title": "红马传媒(大麦网)",
     "iconKey": "DaMai",
     "suggestion": "- DaMai.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Damai.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/damai.png",
     "isCombined": false,
     "buttons": [
       {
@@ -8470,20 +7602,6 @@
     ]
   },
   {
-    "id": "DirectNeedToRemove",
-    "title": "DirectNeedToRemove",
-    "iconKey": "DirectNeedToRemove",
-    "suggestion": "- DirectNeedToRemove.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Direct.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/DirectNeedToRemove/DirectNeedToRemove.list"
-      }
-    ]
-  },
-  {
     "id": "Discord",
     "title": "Discord",
     "iconKey": "Discord",
@@ -8550,20 +7668,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Disney/Disney.list"
-      }
-    ]
-  },
-  {
-    "id": "Disneyplus",
-    "title": "Disneyplus",
-    "iconKey": "Disneyplus",
-    "suggestion": "- Disneyplus.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DisneyPlus.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Disneyplus/Disneyplus.list"
       }
     ]
   },
@@ -9156,62 +8260,6 @@
     ]
   },
   {
-    "id": "EC",
-    "title": "EC",
-    "iconKey": "EC",
-    "suggestion": "- EC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EC/EC.list"
-      }
-    ]
-  },
-  {
-    "id": "EE",
-    "title": "EE",
-    "iconKey": "EE",
-    "suggestion": "- EE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EE/EE.list"
-      }
-    ]
-  },
-  {
-    "id": "EG",
-    "title": "EG",
-    "iconKey": "EG",
-    "suggestion": "- EG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EG/EG.list"
-      }
-    ]
-  },
-  {
-    "id": "EH",
-    "title": "EH",
-    "iconKey": "EH",
-    "suggestion": "- EH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EH/EH.list"
-      }
-    ]
-  },
-  {
     "id": "EHGallery",
     "title": "EHGallery",
     "iconKey": "EHGallery",
@@ -9222,48 +8270,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/EHGallery/EHGallery.list"
-      }
-    ]
-  },
-  {
-    "id": "ER",
-    "title": "ER",
-    "iconKey": "ER",
-    "suggestion": "- ER.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ER/ER.list"
-      }
-    ]
-  },
-  {
-    "id": "ES",
-    "title": "ES",
-    "iconKey": "ES",
-    "suggestion": "- ES.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ES/ES.list"
-      }
-    ]
-  },
-  {
-    "id": "ET",
-    "title": "ET",
-    "iconKey": "ET",
-    "suggestion": "- ET.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ET/ET.list"
       }
     ]
   },
@@ -9814,76 +8820,6 @@
     ]
   },
   {
-    "id": "FI",
-    "title": "FI",
-    "iconKey": "FI",
-    "suggestion": "- FI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FI/FI.list"
-      }
-    ]
-  },
-  {
-    "id": "FJ",
-    "title": "FJ",
-    "iconKey": "FJ",
-    "suggestion": "- FJ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FJ/FJ.list"
-      }
-    ]
-  },
-  {
-    "id": "FK",
-    "title": "FK",
-    "iconKey": "FK",
-    "suggestion": "- FK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FK/FK.list"
-      }
-    ]
-  },
-  {
-    "id": "FM",
-    "title": "FM",
-    "iconKey": "FM",
-    "suggestion": "- FM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FM/FM.list"
-      }
-    ]
-  },
-  {
-    "id": "FO",
-    "title": "FO",
-    "iconKey": "FO",
-    "suggestion": "- FO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FO/FO.list"
-      }
-    ]
-  },
-  {
     "id": "FOXNOW",
     "title": "FOX NOW",
     "iconKey": "FOXNOW",
@@ -9908,20 +8844,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FOXPlus/FOXPlus.list"
-      }
-    ]
-  },
-  {
-    "id": "FR",
-    "title": "FR",
-    "iconKey": "FR",
-    "suggestion": "- FR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/FR/FR.list"
       }
     ]
   },
@@ -10878,76 +9800,6 @@
     ]
   },
   {
-    "id": "GA",
-    "title": "GA",
-    "iconKey": "GA",
-    "suggestion": "- GA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GA/GA.list"
-      }
-    ]
-  },
-  {
-    "id": "GB",
-    "title": "GB",
-    "iconKey": "GB",
-    "suggestion": "- GB.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GB/GB.list"
-      }
-    ]
-  },
-  {
-    "id": "GD",
-    "title": "GD",
-    "iconKey": "GD",
-    "suggestion": "- GD.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GD/GD.list"
-      }
-    ]
-  },
-  {
-    "id": "GE",
-    "title": "GE",
-    "iconKey": "GE",
-    "suggestion": "- GE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GE/GE.list"
-      }
-    ]
-  },
-  {
-    "id": "GF",
-    "title": "GF",
-    "iconKey": "GF",
-    "suggestion": "- GF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GF/GF.list"
-      }
-    ]
-  },
-  {
     "id": "GFW",
     "title": "GFW",
     "iconKey": "GFW",
@@ -10958,202 +9810,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GFW/GFW.list"
-      }
-    ]
-  },
-  {
-    "id": "GG",
-    "title": "GG",
-    "iconKey": "GG",
-    "suggestion": "- GG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GG/GG.list"
-      }
-    ]
-  },
-  {
-    "id": "GH",
-    "title": "GH",
-    "iconKey": "GH",
-    "suggestion": "- GH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GH/GH.list"
-      }
-    ]
-  },
-  {
-    "id": "GI",
-    "title": "GI",
-    "iconKey": "GI",
-    "suggestion": "- GI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GI/GI.list"
-      }
-    ]
-  },
-  {
-    "id": "GL",
-    "title": "GL",
-    "iconKey": "GL",
-    "suggestion": "- GL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GL/GL.list"
-      }
-    ]
-  },
-  {
-    "id": "GM",
-    "title": "GM",
-    "iconKey": "GM",
-    "suggestion": "- GM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GM/GM.list"
-      }
-    ]
-  },
-  {
-    "id": "GN",
-    "title": "GN",
-    "iconKey": "GN",
-    "suggestion": "- GN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GN/GN.list"
-      }
-    ]
-  },
-  {
-    "id": "GP",
-    "title": "GP",
-    "iconKey": "GP",
-    "suggestion": "- GP.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GP/GP.list"
-      }
-    ]
-  },
-  {
-    "id": "GQ",
-    "title": "GQ",
-    "iconKey": "GQ",
-    "suggestion": "- GQ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GQ/GQ.list"
-      }
-    ]
-  },
-  {
-    "id": "GR",
-    "title": "GR",
-    "iconKey": "GR",
-    "suggestion": "- GR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GR/GR.list"
-      }
-    ]
-  },
-  {
-    "id": "GS",
-    "title": "GS",
-    "iconKey": "GS",
-    "suggestion": "- GS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GS/GS.list"
-      }
-    ]
-  },
-  {
-    "id": "GT",
-    "title": "GT",
-    "iconKey": "GT",
-    "suggestion": "- GT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GT/GT.list"
-      }
-    ]
-  },
-  {
-    "id": "GU",
-    "title": "GU",
-    "iconKey": "GU",
-    "suggestion": "- GU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GU/GU.list"
-      }
-    ]
-  },
-  {
-    "id": "GW",
-    "title": "GW",
-    "iconKey": "GW",
-    "suggestion": "- GW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GW/GW.list"
-      }
-    ]
-  },
-  {
-    "id": "GY",
-    "title": "GY",
-    "iconKey": "GY",
-    "suggestion": "- GY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/GY/GY.list"
       }
     ]
   },
@@ -12348,20 +11004,6 @@
     ]
   },
   {
-    "id": "HN",
-    "title": "HN",
-    "iconKey": "HN",
-    "suggestion": "- HN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/HN/HN.list"
-      }
-    ]
-  },
-  {
     "id": "HP",
     "title": "惠普",
     "iconKey": "HP",
@@ -12372,48 +11014,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/HP/HP.list"
-      }
-    ]
-  },
-  {
-    "id": "HR",
-    "title": "HR",
-    "iconKey": "HR",
-    "suggestion": "- HR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/HR/HR.list"
-      }
-    ]
-  },
-  {
-    "id": "HT",
-    "title": "HT",
-    "iconKey": "HT",
-    "suggestion": "- HT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/HT/HT.list"
-      }
-    ]
-  },
-  {
-    "id": "HU",
-    "title": "HU",
-    "iconKey": "HU",
-    "suggestion": "- HU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/HU/HU.list"
       }
     ]
   },
@@ -13402,7 +12002,7 @@
     "title": "湖畔直播",
     "iconKey": "Hupun",
     "suggestion": "- Hupun.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/HUPU.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/hupu.png",
     "isCombined": false,
     "buttons": [
       {
@@ -13468,34 +12068,6 @@
     ]
   },
   {
-    "id": "ID",
-    "title": "ID",
-    "iconKey": "ID",
-    "suggestion": "- ID.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ID/ID.list"
-      }
-    ]
-  },
-  {
-    "id": "IE",
-    "title": "IE",
-    "iconKey": "IE",
-    "suggestion": "- IE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IE/IE.list"
-      }
-    ]
-  },
-  {
     "id": "IKEA",
     "title": "宜家",
     "iconKey": "IKEA",
@@ -13510,34 +12082,6 @@
     ]
   },
   {
-    "id": "IL",
-    "title": "IL",
-    "iconKey": "IL",
-    "suggestion": "- IL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IL/IL.list"
-      }
-    ]
-  },
-  {
-    "id": "IM",
-    "title": "IM",
-    "iconKey": "IM",
-    "suggestion": "- IM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IM/IM.list"
-      }
-    ]
-  },
-  {
     "id": "IMDB",
     "title": "IMDb",
     "iconKey": "IMDB",
@@ -13548,34 +12092,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IMDB/IMDB.list"
-      }
-    ]
-  },
-  {
-    "id": "IN",
-    "title": "IN",
-    "iconKey": "IN",
-    "suggestion": "- IN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IN/IN.list"
-      }
-    ]
-  },
-  {
-    "id": "IO",
-    "title": "IO",
-    "iconKey": "IO",
-    "suggestion": "- IO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IO/IO.list"
       }
     ]
   },
@@ -13604,62 +12120,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IPTVOther/IPTVOther.list"
-      }
-    ]
-  },
-  {
-    "id": "IQ",
-    "title": "IQ",
-    "iconKey": "IQ",
-    "suggestion": "- IQ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IQ/IQ.list"
-      }
-    ]
-  },
-  {
-    "id": "IR",
-    "title": "IR",
-    "iconKey": "IR",
-    "suggestion": "- IR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IR/IR.list"
-      }
-    ]
-  },
-  {
-    "id": "IS",
-    "title": "IS",
-    "iconKey": "IS",
-    "suggestion": "- IS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IS/IS.list"
-      }
-    ]
-  },
-  {
-    "id": "IT",
-    "title": "IT",
-    "iconKey": "IT",
-    "suggestion": "- IT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/IT/IT.list"
       }
     ]
   },
@@ -14280,48 +12740,6 @@
     ]
   },
   {
-    "id": "JE",
-    "title": "JE",
-    "iconKey": "JE",
-    "suggestion": "- JE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/JE/JE.list"
-      }
-    ]
-  },
-  {
-    "id": "JM",
-    "title": "JM",
-    "iconKey": "JM",
-    "suggestion": "- JM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/JM/JM.list"
-      }
-    ]
-  },
-  {
-    "id": "JO",
-    "title": "JO",
-    "iconKey": "JO",
-    "suggestion": "- JO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/JO/JO.list"
-      }
-    ]
-  },
-  {
     "id": "JOOX",
     "title": "JOOX",
     "iconKey": "JOOX",
@@ -14812,62 +13230,6 @@
     ]
   },
   {
-    "id": "KE",
-    "title": "KE",
-    "iconKey": "KE",
-    "suggestion": "- KE.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/ke.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KE/KE.list"
-      }
-    ]
-  },
-  {
-    "id": "KG",
-    "title": "KG",
-    "iconKey": "KG",
-    "suggestion": "- KG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KG/KG.list"
-      }
-    ]
-  },
-  {
-    "id": "KH",
-    "title": "KH",
-    "iconKey": "KH",
-    "suggestion": "- KH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KH/KH.list"
-      }
-    ]
-  },
-  {
-    "id": "KI",
-    "title": "KI",
-    "iconKey": "KI",
-    "suggestion": "- KI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KI/KI.list"
-      }
-    ]
-  },
-  {
     "id": "KKBOX",
     "title": "KKBOX",
     "iconKey": "KKBOX",
@@ -14896,48 +13258,6 @@
     ]
   },
   {
-    "id": "KM",
-    "title": "KM",
-    "iconKey": "KM",
-    "suggestion": "- KM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KM/KM.list"
-      }
-    ]
-  },
-  {
-    "id": "KN",
-    "title": "KN",
-    "iconKey": "KN",
-    "suggestion": "- KN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KN/KN.list"
-      }
-    ]
-  },
-  {
-    "id": "KP",
-    "title": "KP",
-    "iconKey": "KP",
-    "suggestion": "- KP.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KP/KP.list"
-      }
-    ]
-  },
-  {
     "id": "KR",
     "title": "KR",
     "iconKey": "KR",
@@ -14948,48 +13268,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KR/KR.list"
-      }
-    ]
-  },
-  {
-    "id": "KW",
-    "title": "KW",
-    "iconKey": "KW",
-    "suggestion": "- KW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KW/KW.list"
-      }
-    ]
-  },
-  {
-    "id": "KY",
-    "title": "KY",
-    "iconKey": "KY",
-    "suggestion": "- KY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KY/KY.list"
-      }
-    ]
-  },
-  {
-    "id": "KZ",
-    "title": "KZ",
-    "iconKey": "KZ",
-    "suggestion": "- KZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/KZ/KZ.list"
       }
     ]
   },
@@ -15526,25 +13804,11 @@
     ]
   },
   {
-    "id": "Kugou&kuwo",
-    "title": "Kugou&kuwo",
-    "iconKey": "Kugou&kuwo",
-    "suggestion": "- Kugou&kuwo.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/KuGou.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Kugou&kuwo/Kugou&kuwo.list"
-      }
-    ]
-  },
-  {
     "id": "Kugou",
     "title": "Kugou",
     "iconKey": "Kugou",
     "suggestion": "- Kugou.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/KuGou.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kugou.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15586,7 +13850,7 @@
     "title": "Kuwo",
     "iconKey": "Kuwo",
     "suggestion": "- Kuwo.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Kuwo.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kuwo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15610,48 +13874,6 @@
     ]
   },
   {
-    "id": "LA",
-    "title": "LA",
-    "iconKey": "LA",
-    "suggestion": "- LA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LA/LA.list"
-      }
-    ]
-  },
-  {
-    "id": "LB",
-    "title": "LB",
-    "iconKey": "LB",
-    "suggestion": "- LB.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LB/LB.list"
-      }
-    ]
-  },
-  {
-    "id": "LC",
-    "title": "LC",
-    "iconKey": "LC",
-    "suggestion": "- LC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LC/LC.list"
-      }
-    ]
-  },
-  {
     "id": "LG",
     "title": "LG",
     "iconKey": "LG",
@@ -15662,118 +13884,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LG/LG.list"
-      }
-    ]
-  },
-  {
-    "id": "LI",
-    "title": "LI",
-    "iconKey": "LI",
-    "suggestion": "- LI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LI/LI.list"
-      }
-    ]
-  },
-  {
-    "id": "LK",
-    "title": "LK",
-    "iconKey": "LK",
-    "suggestion": "- LK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LK/LK.list"
-      }
-    ]
-  },
-  {
-    "id": "LR",
-    "title": "LR",
-    "iconKey": "LR",
-    "suggestion": "- LR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LR/LR.list"
-      }
-    ]
-  },
-  {
-    "id": "LS",
-    "title": "LS",
-    "iconKey": "LS",
-    "suggestion": "- LS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LS/LS.list"
-      }
-    ]
-  },
-  {
-    "id": "LT",
-    "title": "LT",
-    "iconKey": "LT",
-    "suggestion": "- LT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LT/LT.list"
-      }
-    ]
-  },
-  {
-    "id": "LU",
-    "title": "LU",
-    "iconKey": "LU",
-    "suggestion": "- LU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LU/LU.list"
-      }
-    ]
-  },
-  {
-    "id": "LV",
-    "title": "LV",
-    "iconKey": "LV",
-    "suggestion": "- LV.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LV/LV.list"
-      }
-    ]
-  },
-  {
-    "id": "LY",
-    "title": "LY",
-    "iconKey": "LY",
-    "suggestion": "- LY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/LY/LY.list"
       }
     ]
   },
@@ -16604,62 +14714,6 @@
     ]
   },
   {
-    "id": "MA",
-    "title": "MA",
-    "iconKey": "MA",
-    "suggestion": "- MA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MA/MA.list"
-      }
-    ]
-  },
-  {
-    "id": "MC",
-    "title": "MC",
-    "iconKey": "MC",
-    "suggestion": "- MC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MC/MC.list"
-      }
-    ]
-  },
-  {
-    "id": "MD",
-    "title": "MD",
-    "iconKey": "MD",
-    "suggestion": "- MD.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MD/MD.list"
-      }
-    ]
-  },
-  {
-    "id": "ME",
-    "title": "ME",
-    "iconKey": "ME",
-    "suggestion": "- ME.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ME/ME.list"
-      }
-    ]
-  },
-  {
     "id": "MEGA",
     "title": "MEGA",
     "iconKey": "MEGA",
@@ -16670,118 +14724,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MEGA/MEGA.list"
-      }
-    ]
-  },
-  {
-    "id": "MF",
-    "title": "MF",
-    "iconKey": "MF",
-    "suggestion": "- MF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MF/MF.list"
-      }
-    ]
-  },
-  {
-    "id": "MG",
-    "title": "MG",
-    "iconKey": "MG",
-    "suggestion": "- MG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MG/MG.list"
-      }
-    ]
-  },
-  {
-    "id": "MH",
-    "title": "MH",
-    "iconKey": "MH",
-    "suggestion": "- MH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MH/MH.list"
-      }
-    ]
-  },
-  {
-    "id": "MK",
-    "title": "MK",
-    "iconKey": "MK",
-    "suggestion": "- MK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MK/MK.list"
-      }
-    ]
-  },
-  {
-    "id": "ML",
-    "title": "ML",
-    "iconKey": "ML",
-    "suggestion": "- ML.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ML/ML.list"
-      }
-    ]
-  },
-  {
-    "id": "MM",
-    "title": "MM",
-    "iconKey": "MM",
-    "suggestion": "- MM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MM/MM.list"
-      }
-    ]
-  },
-  {
-    "id": "MN",
-    "title": "MN",
-    "iconKey": "MN",
-    "suggestion": "- MN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MN/MN.list"
-      }
-    ]
-  },
-  {
-    "id": "MO",
-    "title": "MO",
-    "iconKey": "MO",
-    "suggestion": "- MO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MO/MO.list"
       }
     ]
   },
@@ -16824,160 +14766,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MOOV/MOOV.list"
-      }
-    ]
-  },
-  {
-    "id": "MP",
-    "title": "MP",
-    "iconKey": "MP",
-    "suggestion": "- MP.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MP/MP.list"
-      }
-    ]
-  },
-  {
-    "id": "MQ",
-    "title": "MQ",
-    "iconKey": "MQ",
-    "suggestion": "- MQ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MQ/MQ.list"
-      }
-    ]
-  },
-  {
-    "id": "MR",
-    "title": "MR",
-    "iconKey": "MR",
-    "suggestion": "- MR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MR/MR.list"
-      }
-    ]
-  },
-  {
-    "id": "MS",
-    "title": "MS",
-    "iconKey": "MS",
-    "suggestion": "- MS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MS/MS.list"
-      }
-    ]
-  },
-  {
-    "id": "MT",
-    "title": "MT",
-    "iconKey": "MT",
-    "suggestion": "- MT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MT/MT.list"
-      }
-    ]
-  },
-  {
-    "id": "MU",
-    "title": "MU",
-    "iconKey": "MU",
-    "suggestion": "- MU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MU/MU.list"
-      }
-    ]
-  },
-  {
-    "id": "MV",
-    "title": "MV",
-    "iconKey": "MV",
-    "suggestion": "- MV.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MV/MV.list"
-      }
-    ]
-  },
-  {
-    "id": "MW",
-    "title": "MW",
-    "iconKey": "MW",
-    "suggestion": "- MW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MW/MW.list"
-      }
-    ]
-  },
-  {
-    "id": "MX",
-    "title": "MX",
-    "iconKey": "MX",
-    "suggestion": "- MX.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MX/MX.list"
-      }
-    ]
-  },
-  {
-    "id": "MY",
-    "title": "MY",
-    "iconKey": "MY",
-    "suggestion": "- MY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MY/MY.list"
-      }
-    ]
-  },
-  {
-    "id": "MZ",
-    "title": "MZ",
-    "iconKey": "MZ",
-    "suggestion": "- MZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MZ/MZ.list"
       }
     ]
   },
@@ -18410,20 +16198,6 @@
     ]
   },
   {
-    "id": "NA",
-    "title": "NA",
-    "iconKey": "NA",
-    "suggestion": "- NA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NA/NA.list"
-      }
-    ]
-  },
-  {
     "id": "NBC",
     "title": "NBC",
     "iconKey": "NBC",
@@ -18434,62 +16208,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NBC/NBC.list"
-      }
-    ]
-  },
-  {
-    "id": "NC",
-    "title": "NC",
-    "iconKey": "NC",
-    "suggestion": "- NC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NC/NC.list"
-      }
-    ]
-  },
-  {
-    "id": "NE",
-    "title": "NE",
-    "iconKey": "NE",
-    "suggestion": "- NE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NE/NE.list"
-      }
-    ]
-  },
-  {
-    "id": "NF",
-    "title": "NF",
-    "iconKey": "NF",
-    "suggestion": "- NF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NF/NF.list"
-      }
-    ]
-  },
-  {
-    "id": "NG",
-    "title": "NG",
-    "iconKey": "NG",
-    "suggestion": "- NG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NG/NG.list"
       }
     ]
   },
@@ -18522,76 +16240,6 @@
     ]
   },
   {
-    "id": "NI",
-    "title": "NI",
-    "iconKey": "NI",
-    "suggestion": "- NI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NI/NI.list"
-      }
-    ]
-  },
-  {
-    "id": "NL",
-    "title": "NL",
-    "iconKey": "NL",
-    "suggestion": "- NL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NL/NL.list"
-      }
-    ]
-  },
-  {
-    "id": "NO",
-    "title": "NO",
-    "iconKey": "NO",
-    "suggestion": "- NO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NO/NO.list"
-      }
-    ]
-  },
-  {
-    "id": "NP",
-    "title": "NP",
-    "iconKey": "NP",
-    "suggestion": "- NP.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NP/NP.list"
-      }
-    ]
-  },
-  {
-    "id": "NR",
-    "title": "NR",
-    "iconKey": "NR",
-    "suggestion": "- NR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NR/NR.list"
-      }
-    ]
-  },
-  {
     "id": "NTPService",
     "title": "NTP服务",
     "iconKey": "NTPService",
@@ -18602,20 +16250,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NTPService/NTPService.list"
-      }
-    ]
-  },
-  {
-    "id": "NU",
-    "title": "NU",
-    "iconKey": "NU",
-    "suggestion": "- NU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NU/NU.list"
       }
     ]
   },
@@ -18644,20 +16278,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NYTimes/NYTimes.list"
-      }
-    ]
-  },
-  {
-    "id": "NZ",
-    "title": "NZ",
-    "iconKey": "NZ",
-    "suggestion": "- NZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/NZ/NZ.list"
       }
     ]
   },
@@ -19408,26 +17028,12 @@
     "title": "OKX交易所",
     "iconKey": "OKX",
     "suggestion": "- OKX.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OKX.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/okx.png",
     "isCombined": false,
     "buttons": [
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/OKX/OKX.list"
-      }
-    ]
-  },
-  {
-    "id": "OM",
-    "title": "OM",
-    "iconKey": "OM",
-    "suggestion": "- OM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/OM/OM.list"
       }
     ]
   },
@@ -19978,20 +17584,6 @@
     ]
   },
   {
-    "id": "PA",
-    "title": "PA",
-    "iconKey": "PA",
-    "suggestion": "- PA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PA/PA.list"
-      }
-    ]
-  },
-  {
     "id": "PBS",
     "title": "PBS",
     "iconKey": "PBS",
@@ -20034,118 +17626,6 @@
     ]
   },
   {
-    "id": "PE",
-    "title": "PE",
-    "iconKey": "PE",
-    "suggestion": "- PE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PE/PE.list"
-      }
-    ]
-  },
-  {
-    "id": "PF",
-    "title": "PF",
-    "iconKey": "PF",
-    "suggestion": "- PF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PF/PF.list"
-      }
-    ]
-  },
-  {
-    "id": "PG",
-    "title": "PG",
-    "iconKey": "PG",
-    "suggestion": "- PG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PG/PG.list"
-      }
-    ]
-  },
-  {
-    "id": "PH",
-    "title": "PH",
-    "iconKey": "PH",
-    "suggestion": "- PH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PH/PH.list"
-      }
-    ]
-  },
-  {
-    "id": "PK",
-    "title": "PK",
-    "iconKey": "PK",
-    "suggestion": "- PK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PK/PK.list"
-      }
-    ]
-  },
-  {
-    "id": "PL",
-    "title": "PL",
-    "iconKey": "PL",
-    "suggestion": "- PL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PL/PL.list"
-      }
-    ]
-  },
-  {
-    "id": "PM",
-    "title": "PM",
-    "iconKey": "PM",
-    "suggestion": "- PM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PM/PM.list"
-      }
-    ]
-  },
-  {
-    "id": "PN",
-    "title": "PN",
-    "iconKey": "PN",
-    "suggestion": "- PN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PN/PN.list"
-      }
-    ]
-  },
-  {
     "id": "PPTV",
     "title": "PPTV",
     "iconKey": "PPTV",
@@ -20160,34 +17640,6 @@
     ]
   },
   {
-    "id": "PR",
-    "title": "PR",
-    "iconKey": "PR",
-    "suggestion": "- PR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PR/PR.list"
-      }
-    ]
-  },
-  {
-    "id": "PS",
-    "title": "PS",
-    "iconKey": "PS",
-    "suggestion": "- PS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PS/PS.list"
-      }
-    ]
-  },
-  {
     "id": "PSBC",
     "title": "中国邮政储蓄银行",
     "iconKey": "PSBC",
@@ -20198,48 +17650,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PSBC/PSBC.list"
-      }
-    ]
-  },
-  {
-    "id": "PT",
-    "title": "PT",
-    "iconKey": "PT",
-    "suggestion": "- PT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PT/PT.list"
-      }
-    ]
-  },
-  {
-    "id": "PW",
-    "title": "PW",
-    "iconKey": "PW",
-    "suggestion": "- PW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PW/PW.list"
-      }
-    ]
-  },
-  {
-    "id": "PY",
-    "title": "PY",
-    "iconKey": "PY",
-    "suggestion": "- PY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/PY/PY.list"
       }
     ]
   },
@@ -20710,7 +18120,7 @@
     "title": "Pixiv",
     "iconKey": "Pixiv",
     "suggestion": "- Pixiv.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/pixiv.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pixiv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21126,16 +18536,16 @@
     ]
   },
   {
-    "id": "Proxygfwlist",
-    "title": "Proxygfwlist",
-    "iconKey": "Proxygfwlist",
-    "suggestion": "- Proxygfwlist.list 单独使用。",
+    "id": "ProxyGFWlist",
+    "title": "ProxyGFWlist",
+    "iconKey": "ProxyGFWlist",
+    "suggestion": "- ProxyGFWlist.list 单独使用。",
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Proxy.png",
     "isCombined": false,
     "buttons": [
       {
         "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Proxygfwlist/Proxygfwlist.list"
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ProxyGFWlist/ProxyGFWlist.list"
       }
     ]
   },
@@ -21248,20 +18658,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Python/Python.list"
-      }
-    ]
-  },
-  {
-    "id": "QA",
-    "title": "QA",
-    "iconKey": "QA",
-    "suggestion": "- QA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/QA/QA.list"
       }
     ]
   },
@@ -21560,48 +18956,6 @@
     ]
   },
   {
-    "id": "RE",
-    "title": "RE",
-    "iconKey": "RE",
-    "suggestion": "- RE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RE/RE.list"
-      }
-    ]
-  },
-  {
-    "id": "RO",
-    "title": "RO",
-    "iconKey": "RO",
-    "suggestion": "- RO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RO/RO.list"
-      }
-    ]
-  },
-  {
-    "id": "RS",
-    "title": "RS",
-    "iconKey": "RS",
-    "suggestion": "- RS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RS/RS.list"
-      }
-    ]
-  },
-  {
     "id": "RTHK",
     "title": "香港电台",
     "iconKey": "RTHK",
@@ -21612,34 +18966,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RTHK/RTHK.list"
-      }
-    ]
-  },
-  {
-    "id": "RU",
-    "title": "RU",
-    "iconKey": "RU",
-    "suggestion": "- RU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RU/RU.list"
-      }
-    ]
-  },
-  {
-    "id": "RW",
-    "title": "RW",
-    "iconKey": "RW",
-    "suggestion": "- RW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RW/RW.list"
       }
     ]
   },
@@ -21920,20 +19246,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Remnawave/Remnawave.list"
-      }
-    ]
-  },
-  {
-    "id": "RemoteDesktop",
-    "title": "RemoteDesktop",
-    "iconKey": "RemoteDesktop",
-    "suggestion": "- RemoteDesktop.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Des.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RemoteDesktop/RemoteDesktop.list"
       }
     ]
   },
@@ -22246,62 +19558,6 @@
     ]
   },
   {
-    "id": "SA",
-    "title": "SA",
-    "iconKey": "SA",
-    "suggestion": "- SA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SA/SA.list"
-      }
-    ]
-  },
-  {
-    "id": "SC",
-    "title": "SC",
-    "iconKey": "SC",
-    "suggestion": "- SC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SC/SC.list"
-      }
-    ]
-  },
-  {
-    "id": "SD",
-    "title": "SD",
-    "iconKey": "SD",
-    "suggestion": "- SD.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SD/SD.list"
-      }
-    ]
-  },
-  {
-    "id": "SE",
-    "title": "SE",
-    "iconKey": "SE",
-    "suggestion": "- SE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SE/SE.list"
-      }
-    ]
-  },
-  {
     "id": "SFExpress",
     "title": "顺丰速运",
     "iconKey": "SFExpress",
@@ -22326,90 +19582,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SG/SG.list"
-      }
-    ]
-  },
-  {
-    "id": "SH",
-    "title": "SH",
-    "iconKey": "SH",
-    "suggestion": "- SH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SH/SH.list"
-      }
-    ]
-  },
-  {
-    "id": "SI",
-    "title": "SI",
-    "iconKey": "SI",
-    "suggestion": "- SI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SI/SI.list"
-      }
-    ]
-  },
-  {
-    "id": "SJ",
-    "title": "SJ",
-    "iconKey": "SJ",
-    "suggestion": "- SJ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SJ/SJ.list"
-      }
-    ]
-  },
-  {
-    "id": "SK",
-    "title": "SK",
-    "iconKey": "SK",
-    "suggestion": "- SK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SK/SK.list"
-      }
-    ]
-  },
-  {
-    "id": "SL",
-    "title": "SL",
-    "iconKey": "SL",
-    "suggestion": "- SL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SL/SL.list"
-      }
-    ]
-  },
-  {
-    "id": "SM",
-    "title": "SM",
-    "iconKey": "SM",
-    "suggestion": "- SM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SM/SM.list"
       }
     ]
   },
@@ -22442,62 +19614,6 @@
     ]
   },
   {
-    "id": "SN",
-    "title": "SN",
-    "iconKey": "SN",
-    "suggestion": "- SN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SN/SN.list"
-      }
-    ]
-  },
-  {
-    "id": "SO",
-    "title": "SO",
-    "iconKey": "SO",
-    "suggestion": "- SO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SO/SO.list"
-      }
-    ]
-  },
-  {
-    "id": "SR",
-    "title": "SR",
-    "iconKey": "SR",
-    "suggestion": "- SR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SR/SR.list"
-      }
-    ]
-  },
-  {
-    "id": "SS",
-    "title": "SS",
-    "iconKey": "SS",
-    "suggestion": "- SS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SS/SS.list"
-      }
-    ]
-  },
-  {
     "id": "STUN",
     "title": "STUN / WebRTC 服务",
     "iconKey": "STUN",
@@ -22508,62 +19624,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/STUN/STUN.list"
-      }
-    ]
-  },
-  {
-    "id": "SV",
-    "title": "SV",
-    "iconKey": "SV",
-    "suggestion": "- SV.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SV/SV.list"
-      }
-    ]
-  },
-  {
-    "id": "SX",
-    "title": "SX",
-    "iconKey": "SX",
-    "suggestion": "- SX.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SX/SX.list"
-      }
-    ]
-  },
-  {
-    "id": "SY",
-    "title": "SY",
-    "iconKey": "SY",
-    "suggestion": "- SY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SY/SY.list"
-      }
-    ]
-  },
-  {
-    "id": "SZ",
-    "title": "SZ",
-    "iconKey": "SZ",
-    "suggestion": "- SZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/SZ/SZ.list"
       }
     ]
   },
@@ -24500,20 +21560,6 @@
     ]
   },
   {
-    "id": "TC",
-    "title": "TC",
-    "iconKey": "TC",
-    "suggestion": "- TC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TC/TC.list"
-      }
-    ]
-  },
-  {
     "id": "TCL",
     "title": "TCL",
     "iconKey": "TCL",
@@ -24528,62 +21574,6 @@
     ]
   },
   {
-    "id": "TD",
-    "title": "TD",
-    "iconKey": "TD",
-    "suggestion": "- TD.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TD/TD.list"
-      }
-    ]
-  },
-  {
-    "id": "TF",
-    "title": "TF",
-    "iconKey": "TF",
-    "suggestion": "- TF.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TF/TF.list"
-      }
-    ]
-  },
-  {
-    "id": "TG",
-    "title": "TG",
-    "iconKey": "TG",
-    "suggestion": "- TG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TG/TG.list"
-      }
-    ]
-  },
-  {
-    "id": "TH",
-    "title": "TH",
-    "iconKey": "TH",
-    "suggestion": "- TH.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TH/TH.list"
-      }
-    ]
-  },
-  {
     "id": "TIDAL",
     "title": "TIDAL",
     "iconKey": "TIDAL",
@@ -24594,132 +21584,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TIDAL/TIDAL.list"
-      }
-    ]
-  },
-  {
-    "id": "TJ",
-    "title": "TJ",
-    "iconKey": "TJ",
-    "suggestion": "- TJ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TJ/TJ.list"
-      }
-    ]
-  },
-  {
-    "id": "TK",
-    "title": "TK",
-    "iconKey": "TK",
-    "suggestion": "- TK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TK/TK.list"
-      }
-    ]
-  },
-  {
-    "id": "TL",
-    "title": "TL",
-    "iconKey": "TL",
-    "suggestion": "- TL.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TL/TL.list"
-      }
-    ]
-  },
-  {
-    "id": "TM",
-    "title": "TM",
-    "iconKey": "TM",
-    "suggestion": "- TM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TM/TM.list"
-      }
-    ]
-  },
-  {
-    "id": "TN",
-    "title": "TN",
-    "iconKey": "TN",
-    "suggestion": "- TN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TN/TN.list"
-      }
-    ]
-  },
-  {
-    "id": "TO",
-    "title": "TO",
-    "iconKey": "TO",
-    "suggestion": "- TO.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TO/TO.list"
-      }
-    ]
-  },
-  {
-    "id": "TR",
-    "title": "TR",
-    "iconKey": "TR",
-    "suggestion": "- TR.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TR/TR.list"
-      }
-    ]
-  },
-  {
-    "id": "TT",
-    "title": "TT",
-    "iconKey": "TT",
-    "suggestion": "- TT.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/TT.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TT/TT.list"
-      }
-    ]
-  },
-  {
-    "id": "TV",
-    "title": "TV",
-    "iconKey": "TV",
-    "suggestion": "- TV.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TV/TV.list"
       }
     ]
   },
@@ -24762,20 +21626,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TW/TW.list"
-      }
-    ]
-  },
-  {
-    "id": "TZ",
-    "title": "TZ",
-    "iconKey": "TZ",
-    "suggestion": "- TZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/TZ/TZ.list"
       }
     ]
   },
@@ -24882,7 +21732,7 @@
     "title": "Talkatone",
     "iconKey": "Talkatone",
     "suggestion": "- Talkatone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Talkatone.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/talkatone.png",
     "isCombined": false,
     "buttons": [
       {
@@ -25312,20 +22162,6 @@
     ]
   },
   {
-    "id": "Test",
-    "title": "Test",
-    "iconKey": "Test",
-    "suggestion": "- Test.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/TES.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Test/Test.list"
-      }
-    ]
-  },
-  {
     "id": "TestFlight",
     "title": "TestFlight",
     "iconKey": "TestFlight",
@@ -25638,7 +22474,7 @@
     "title": "TikTok",
     "iconKey": "TikTok",
     "suggestion": "- TikTok.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/TikTok.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/TikTok.png",
     "isCombined": false,
     "buttons": [
       {
@@ -26222,20 +23058,6 @@
     ]
   },
   {
-    "id": "UA",
-    "title": "UA",
-    "iconKey": "UA",
-    "suggestion": "- UA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/UA/UA.list"
-      }
-    ]
-  },
-  {
     "id": "UBI",
     "title": "育碧",
     "iconKey": "UBI",
@@ -26278,20 +23100,6 @@
     ]
   },
   {
-    "id": "UG",
-    "title": "UG",
-    "iconKey": "UG",
-    "suggestion": "- UG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/UG/UG.list"
-      }
-    ]
-  },
-  {
     "id": "UKMedia",
     "title": "UKMedia",
     "iconKey": "UKMedia",
@@ -26302,20 +23110,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/UKMedia/UKMedia.list"
-      }
-    ]
-  },
-  {
-    "id": "UM",
-    "title": "UM",
-    "iconKey": "UM",
-    "suggestion": "- UM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/UM/UM.list"
       }
     ]
   },
@@ -26358,34 +23152,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/USMedia/USMedia.list"
-      }
-    ]
-  },
-  {
-    "id": "UY",
-    "title": "UY",
-    "iconKey": "UY",
-    "suggestion": "- UY.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/UY/UY.list"
-      }
-    ]
-  },
-  {
-    "id": "UZ",
-    "title": "UZ",
-    "iconKey": "UZ",
-    "suggestion": "- UZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/UZ/UZ.list"
       }
     ]
   },
@@ -26684,76 +23450,6 @@
     ]
   },
   {
-    "id": "VA",
-    "title": "VA",
-    "iconKey": "VA",
-    "suggestion": "- VA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VA/VA.list"
-      }
-    ]
-  },
-  {
-    "id": "VC",
-    "title": "VC",
-    "iconKey": "VC",
-    "suggestion": "- VC.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VC/VC.list"
-      }
-    ]
-  },
-  {
-    "id": "VE",
-    "title": "VE",
-    "iconKey": "VE",
-    "suggestion": "- VE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VE/VE.list"
-      }
-    ]
-  },
-  {
-    "id": "VG",
-    "title": "VG",
-    "iconKey": "VG",
-    "suggestion": "- VG.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VG/VG.list"
-      }
-    ]
-  },
-  {
-    "id": "VI",
-    "title": "VI",
-    "iconKey": "VI",
-    "suggestion": "- VI.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VI/VI.list"
-      }
-    ]
-  },
-  {
     "id": "VISA",
     "title": "VISA",
     "iconKey": "VISA",
@@ -26782,20 +23478,6 @@
     ]
   },
   {
-    "id": "VN",
-    "title": "VN",
-    "iconKey": "VN",
-    "suggestion": "- VN.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VN/VN.list"
-      }
-    ]
-  },
-  {
     "id": "VOA",
     "title": "VOA",
     "iconKey": "VOA",
@@ -26806,20 +23488,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VOA/VOA.list"
-      }
-    ]
-  },
-  {
-    "id": "VU",
-    "title": "VU",
-    "iconKey": "VU",
-    "suggestion": "- VU.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/VU/VU.list"
       }
     ]
   },
@@ -27342,20 +24010,6 @@
     ]
   },
   {
-    "id": "WF",
-    "title": "WF",
-    "iconKey": "WF",
-    "suggestion": "- WF.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/wf.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/WF/WF.list"
-      }
-    ]
-  },
-  {
     "id": "WIX",
     "title": "WIX",
     "iconKey": "WIX",
@@ -27366,20 +24020,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/WIX/WIX.list"
-      }
-    ]
-  },
-  {
-    "id": "WS",
-    "title": "WS",
-    "iconKey": "WS",
-    "suggestion": "- WS.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/WS/WS.list"
       }
     ]
   },
@@ -27402,7 +24042,7 @@
     "title": "Walmart",
     "iconKey": "Walmart",
     "suggestion": "- Walmart.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
     "isCombined": false,
     "buttons": [
       {
@@ -28168,20 +24808,6 @@
     ]
   },
   {
-    "id": "X",
-    "title": "X",
-    "iconKey": "X",
-    "suggestion": "- X.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/X/X.list"
-      }
-    ]
-  },
-  {
     "id": "X5",
     "title": "X5零售",
     "iconKey": "X5",
@@ -28192,20 +24818,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/X5/X5.list"
-      }
-    ]
-  },
-  {
-    "id": "XK",
-    "title": "XK",
-    "iconKey": "XK",
-    "suggestion": "- XK.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/XK/XK.list"
       }
     ]
   },
@@ -28588,34 +25200,6 @@
     ]
   },
   {
-    "id": "YE",
-    "title": "YE",
-    "iconKey": "YE",
-    "suggestion": "- YE.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/YE/YE.list"
-      }
-    ]
-  },
-  {
-    "id": "YT",
-    "title": "YT",
-    "iconKey": "YT",
-    "suggestion": "- YT.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/YT/YT.list"
-      }
-    ]
-  },
-  {
     "id": "YYeTs",
     "title": "人人影视",
     "iconKey": "人人影视",
@@ -28868,20 +25452,6 @@
     ]
   },
   {
-    "id": "Youku&tudou",
-    "title": "Youku&tudou",
-    "iconKey": "Youku&tudou",
-    "suggestion": "- Youku&tudou.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/youku.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Youku&tudou/Youku&tudou.list"
-      }
-    ]
-  },
-  {
     "id": "Youku",
     "title": "优酷",
     "iconKey": "Youku",
@@ -29078,20 +25648,6 @@
     ]
   },
   {
-    "id": "ZA",
-    "title": "ZA",
-    "iconKey": "ZA",
-    "suggestion": "- ZA.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZA/ZA.list"
-      }
-    ]
-  },
-  {
     "id": "ZDNS",
     "title": "国家工程研究中心",
     "iconKey": "ZDNS",
@@ -29116,48 +25672,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZLibrary/ZLibrary.list"
-      }
-    ]
-  },
-  {
-    "id": "ZM",
-    "title": "ZM",
-    "iconKey": "ZM",
-    "suggestion": "- ZM.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZM/ZM.list"
-      }
-    ]
-  },
-  {
-    "id": "ZW",
-    "title": "ZW",
-    "iconKey": "ZW",
-    "suggestion": "- ZW.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZW/ZW.list"
-      }
-    ]
-  },
-  {
-    "id": "ZZ",
-    "title": "ZZ",
-    "iconKey": "ZZ",
-    "suggestion": "- ZZ.list 单独使用。",
-    "icon": "",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/ZZ/ZZ.list"
       }
     ]
   },
