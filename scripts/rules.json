@@ -17486,6 +17486,20 @@
     ]
   },
   {
+    "id": "MetaAi",
+    "title": "MetaAi",
+    "iconKey": "MetaAi",
+    "suggestion": "- MetaAi.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/meta.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MetaAi/MetaAi.list"
+      }
+    ]
+  },
+  {
     "id": "Metabrainz",
     "title": "MetaBrainz数据",
     "iconKey": "Metabrainz",
