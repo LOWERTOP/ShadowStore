@@ -994,34 +994,6 @@
     ]
   },
   {
-    "id": "Adblock",
-    "title": "Adblock",
-    "iconKey": "Adblock",
-    "suggestion": "- Adblock.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AdBlock.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Adblock/Adblock.list"
-      }
-    ]
-  },
-  {
-    "id": "Adblockplus",
-    "title": "Adblockplus",
-    "iconKey": "Adblockplus",
-    "suggestion": "- Adblockplus.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AdblockPlus.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Adblockplus/Adblockplus.list"
-      }
-    ]
-  },
-  {
     "id": "AddToAny",
     "title": "AddToAny",
     "iconKey": "AddToAny",
@@ -4704,62 +4676,6 @@
     ]
   },
   {
-    "id": "CategoryAds",
-    "title": "CategoryAds",
-    "iconKey": "CategoryAds",
-    "suggestion": "- CategoryAds.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ads.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryAds/CategoryAds.list"
-      }
-    ]
-  },
-  {
-    "id": "CategoryAdsAll",
-    "title": "CategoryAdsAll",
-    "iconKey": "CategoryAdsAll",
-    "suggestion": "- CategoryAdsAll.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ads.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryAdsAll/CategoryAdsAll.list"
-      }
-    ]
-  },
-  {
-    "id": "CategoryAdsAndTelemetry",
-    "title": "CategoryAdsAndTelemetry",
-    "iconKey": "CategoryAdsAndTelemetry",
-    "suggestion": "- CategoryAdsAndTelemetry.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ads.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryAdsAndTelemetry/CategoryAdsAndTelemetry.list"
-      }
-    ]
-  },
-  {
-    "id": "CategoryAdsIr",
-    "title": "CategoryAdsIr",
-    "iconKey": "CategoryAdsIr",
-    "suggestion": "- CategoryAdsIr.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ads.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryAdsIr/CategoryAdsIr.list"
-      }
-    ]
-  },
-  {
     "id": "CategoryAi!cn",
     "title": "CategoryAi!cn",
     "iconKey": "CategoryAi!cn",
@@ -5036,6 +4952,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryCdnCn/CategoryCdnCn.list"
+      }
+    ]
+  },
+  {
+    "id": "CategoryCnExpat",
+    "title": "CategoryCnExpat",
+    "iconKey": "CategoryCnExpat",
+    "suggestion": "- CategoryCnExpat.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/nex.jpeg",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryCnExpat/CategoryCnExpat.list"
       }
     ]
   },
@@ -5554,20 +5484,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryHospitalCn/CategoryHospitalCn.list"
-      }
-    ]
-  },
-  {
-    "id": "CategoryHttpdnsCn",
-    "title": "CategoryHttpdnsCn",
-    "iconKey": "CategoryHttpdnsCn",
-    "suggestion": "- CategoryHttpdnsCn.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/1024px/HTTPDNS.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryHttpdnsCn/CategoryHttpdnsCn.list"
       }
     ]
   },
@@ -6254,20 +6170,6 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryTechMediaRu/CategoryTechMediaRu.list"
-      }
-    ]
-  },
-  {
-    "id": "CategoryTelemetry",
-    "title": "CategoryTelemetry",
-    "iconKey": "CategoryTelemetry",
-    "suggestion": "- CategoryTelemetry.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/ELE.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/CategoryTelemetry/CategoryTelemetry.list"
       }
     ]
   },
@@ -21994,20 +21896,6 @@
     ]
   },
   {
-    "id": "RejectNeedToRemove",
-    "title": "RejectNeedToRemove",
-    "iconKey": "RejectNeedToRemove",
-    "suggestion": "- RejectNeedToRemove.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Reject.png",
-    "isCombined": false,
-    "buttons": [
-      {
-        "label": "复制规则集",
-        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/RejectNeedToRemove/RejectNeedToRemove.list"
-      }
-    ]
-  },
-  {
     "id": "Remnawave",
     "title": "Remnawave",
     "iconKey": "Remnawave",
@@ -23418,6 +23306,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Skyperfect/Skyperfect.list"
+      }
+    ]
+  },
+  {
+    "id": "Skyworth",
+    "title": "Skyworth",
+    "iconKey": "Skyworth",
+    "suggestion": "- Skyworth.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Skyworth/Skyworth.list"
       }
     ]
   },
