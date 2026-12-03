@@ -32045,6 +32045,28 @@
     "_searchKeywords": "v2er repair 此远程订阅用于修复用户主页解析异常问题 zirawell r-store"
   },
   {
+    "name": "v2ex",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Web/V/v2ex/v2ex.sgmodule",
+    "category": "module",
+    "description": "V2EX - V2EX",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/V2ex.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FWeb%2FV%2Fv2ex%2Fv2ex.sgmodule",
+    "isDubious": false,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "v2ex v2ex - v2ex zirawell r-store"
+  },
+  {
     "name": "VVebo - VVEBO",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/V/vvebo/vvebo.sgmodule",
     "category": "module",
