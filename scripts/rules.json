@@ -4470,7 +4470,7 @@
     "title": "Chinaonekeylogin",
     "iconKey": "Chinaonekeylogin",
     "suggestion": "- Chinaonekeylogin.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OneKey.png",
     "isCombined": false,
     "buttons": [
       {
@@ -5632,7 +5632,7 @@
     "title": "红马传媒(大麦网)",
     "iconKey": "DaMai",
     "suggestion": "- DaMai.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/damai.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Damai.png",
     "isCombined": false,
     "buttons": [
       {
@@ -10798,7 +10798,7 @@
     "title": "湖畔直播",
     "iconKey": "Hupun",
     "suggestion": "- Hupun.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/hupu.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/HUPU.png",
     "isCombined": false,
     "buttons": [
       {
@@ -12632,7 +12632,7 @@
     "title": "Kugou",
     "iconKey": "Kugou",
     "suggestion": "- Kugou.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kugou.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/KuGou.png",
     "isCombined": false,
     "buttons": [
       {
@@ -12674,7 +12674,7 @@
     "title": "Kuwo",
     "iconKey": "Kuwo",
     "suggestion": "- Kuwo.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/kuwo.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Kuwo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16076,7 +16076,7 @@
     "title": "OKX交易所",
     "iconKey": "OKX",
     "suggestion": "- OKX.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/okx.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OKX.png",
     "isCombined": false,
     "buttons": [
       {
@@ -17224,7 +17224,7 @@
     "title": "Pixiv",
     "iconKey": "Pixiv",
     "suggestion": "- Pixiv.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pixiv.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/pixiv.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21788,7 +21788,7 @@
     "title": "TikTok",
     "iconKey": "TikTok",
     "suggestion": "- TikTok.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/TikTok.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/TikTok.png",
     "isCombined": false,
     "buttons": [
       {
@@ -23398,7 +23398,7 @@
     "title": "Walmart",
     "iconKey": "Walmart",
     "suggestion": "- Walmart.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
     "isCombined": false,
     "buttons": [
       {
