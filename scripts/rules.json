@@ -338,7 +338,7 @@
   {
     "id": "58TongCheng",
     "title": "58同城",
-    "iconKey": "58同城",
+    "iconKey": "58TongCheng",
     "suggestion": "- 58TongCheng.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/38/6a/7a386a38-a977-6d21-5924-4f5c496accf6/AppIcon-0-0-1x_U007emarketing-0-8-0-0-P3-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -464,7 +464,7 @@
   {
     "id": "9to5",
     "title": "9to5Mac",
-    "iconKey": "9to5",
+    "iconKey": "9to5Mac",
     "suggestion": "- 9to5.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/27/a7/dc27a7bf-a6c1-b99b-064b-75c5e3897a43/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -662,7 +662,7 @@
     "title": "Acceleratedirectsites",
     "iconKey": "Acceleratedirectsites",
     "suggestion": "- Acceleratedirectsites.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Direct.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/TES.png",
     "isCombined": false,
     "buttons": [
       {
@@ -858,7 +858,7 @@
     "title": "Adobe激活验证",
     "iconKey": "AdobeActivation",
     "suggestion": "- AdobeActivation.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Adobe.png",
     "isCombined": false,
     "buttons": [
       {
@@ -1054,7 +1054,7 @@
     "title": "Ali213",
     "iconKey": "Ali213",
     "suggestion": "- Ali213.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Alibaba.png",
     "isCombined": false,
     "buttons": [
       {
@@ -1080,7 +1080,7 @@
   {
     "id": "Alibaba",
     "title": "阿里巴巴",
-    "iconKey": "阿里巴巴",
+    "iconKey": "Alibaba",
     "suggestion": "- Alibaba.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/29/3b/1b/293b1b5b-5299-b13f-da7e-bfd31420c1ac/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
     "isCombined": false,
@@ -1096,7 +1096,7 @@
     "title": "Alibabacloud",
     "iconKey": "Alibabacloud",
     "suggestion": "- Alibabacloud.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AlibabaCloud.png",
     "isCombined": false,
     "buttons": [
       {
@@ -1122,7 +1122,7 @@
   {
     "id": "Aliyun",
     "title": "阿里云",
-    "iconKey": "阿里云",
+    "iconKey": "Aliyun",
     "suggestion": "- Aliyun.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/eb/1b/16eb1be9-ae70-ad51-19c7-c3405a6216ad/AppIcon-0-1x_U007epad-0-1-0-85-220-0.png/512x512bb.jpg",
     "isCombined": false,
@@ -2328,7 +2328,7 @@
     "title": "BaiDuTieBa",
     "iconKey": "BaiDuTieBa",
     "suggestion": "- BaiDuTieBa.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/baidutieba.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BaiduTieba.png",
     "isCombined": false,
     "buttons": [
       {
@@ -2580,7 +2580,7 @@
     "title": "Bbciplayer",
     "iconKey": "Bbciplayer",
     "suggestion": "- Bbciplayer.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/play.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BBC.png",
     "isCombined": false,
     "buttons": [
       {
@@ -2846,7 +2846,7 @@
     "title": "币安交易所",
     "iconKey": "Binance",
     "suggestion": "- Binance.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Binance.png",
     "isCombined": false,
     "buttons": [
       {
@@ -3252,7 +3252,7 @@
     "title": "Borneoschematics",
     "iconKey": "Borneoschematics",
     "suggestion": "- Borneoschematics.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hema.png",
     "isCombined": false,
     "buttons": [
       {
@@ -3644,7 +3644,7 @@
     "title": "CIBN互联网电视",
     "iconKey": "CIBN",
     "suggestion": "- CIBN.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/cib.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CIBN.png",
     "isCombined": false,
     "buttons": [
       {
@@ -3728,7 +3728,7 @@
     "title": "中国互联网络信息中心",
     "iconKey": "CNNIC",
     "suggestion": "- CNNIC.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CNN.png",
     "isCombined": false,
     "buttons": [
       {
@@ -3868,7 +3868,7 @@
     "title": "Camera360",
     "iconKey": "Camera360",
     "suggestion": "- Camera360.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Camera360.png",
     "isCombined": false,
     "buttons": [
       {
@@ -4470,7 +4470,7 @@
     "title": "Chinaonekeylogin",
     "iconKey": "Chinaonekeylogin",
     "suggestion": "- Chinaonekeylogin.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/OneKey.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -4778,7 +4778,7 @@
     "title": "CloudCone VPS",
     "iconKey": "Cloudcone",
     "suggestion": "- Cloudcone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -5058,7 +5058,7 @@
     "title": "Coinone交易所",
     "iconKey": "Coinone",
     "suggestion": "- Coinone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -5184,7 +5184,7 @@
     "title": "Comss资讯",
     "iconKey": "Comssone",
     "suggestion": "- Comssone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -5632,7 +5632,7 @@
     "title": "红马传媒(大麦网)",
     "iconKey": "DaMai",
     "suggestion": "- DaMai.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Damai.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Damai.png",
     "isCombined": false,
     "buttons": [
       {
@@ -5730,7 +5730,7 @@
     "title": "Dcard",
     "iconKey": "Dcard",
     "suggestion": "- Dcard.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Dcar.png",
     "isCombined": false,
     "buttons": [
       {
@@ -6106,7 +6106,7 @@
   {
     "id": "DingTalk",
     "title": "钉钉",
-    "iconKey": "钉钉",
+    "iconKey": "DingTalk",
     "suggestion": "- DingTalk.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/2a/86/2b2a864a-43f9-b73d-35c4-08e3f879b7e2/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
     "isCombined": false,
@@ -8642,7 +8642,7 @@
     "title": "GameAcceleratorCn",
     "iconKey": "GameAcceleratorCn",
     "suggestion": "- GameAcceleratorCn.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Game_02.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/ELE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -8754,7 +8754,7 @@
     "title": "Ganji",
     "iconKey": "Ganji",
     "suggestion": "- Ganji.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ganji.png",
     "isCombined": false,
     "buttons": [
       {
@@ -10056,7 +10056,7 @@
     "title": "Hearthstone",
     "iconKey": "Hearthstone",
     "suggestion": "- Hearthstone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -10644,7 +10644,7 @@
     "title": "Hubblephone",
     "iconKey": "Hubblephone",
     "suggestion": "- Hubblephone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -10798,7 +10798,7 @@
     "title": "湖畔直播",
     "iconKey": "Hupun",
     "suggestion": "- Hupun.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/HUPU.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hupu.png",
     "isCombined": false,
     "buttons": [
       {
@@ -11568,7 +11568,7 @@
     "title": "TrueNAS存储",
     "iconKey": "Ixsystems",
     "suggestion": "- Ixsystems.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/xsy.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/EMS.png",
     "isCombined": false,
     "buttons": [
       {
@@ -12548,7 +12548,7 @@
     "title": "Kuaikan",
     "iconKey": "Kuaikan",
     "suggestion": "- Kuaikan.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/KuaiKan.png",
     "isCombined": false,
     "buttons": [
       {
@@ -12688,7 +12688,7 @@
     "title": "共同通讯社",
     "iconKey": "Kyodonews",
     "suggestion": "- Kyodonews.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -13234,7 +13234,7 @@
     "title": "领英",
     "iconKey": "LinkedIn",
     "suggestion": "- LinkedIn.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/linkedin.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/LinkedIn.png",
     "isCombined": false,
     "buttons": [
       {
@@ -13388,7 +13388,7 @@
     "title": "Localizejs",
     "iconKey": "Localizejs",
     "suggestion": "- Localizejs.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/Local.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Alibaba.png",
     "isCombined": false,
     "buttons": [
       {
@@ -13738,7 +13738,7 @@
     "title": "Manhuaren",
     "iconKey": "Manhuaren",
     "suggestion": "- Manhuaren.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/manhuaren.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ManHuaRen.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14284,7 +14284,7 @@
     "title": "Miaomiaozhe",
     "iconKey": "Miaomiaozhe",
     "suggestion": "- Miaomiaozhe.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AoMi.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14452,7 +14452,7 @@
     "title": "明略昭辉",
     "iconKey": "MingLueZhaoHui",
     "suggestion": "- MingLueZhaoHui.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hao123.png",
     "isCombined": false,
     "buttons": [
       {
@@ -14578,7 +14578,7 @@
     "title": "Mixi",
     "iconKey": "Mixi",
     "suggestion": "- Mixi.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mix.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MIX.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15264,7 +15264,7 @@
     "title": "Naver TV",
     "iconKey": "NaverTV",
     "suggestion": "- NaverTV.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Naver.png",
     "isCombined": false,
     "buttons": [
       {
@@ -15460,7 +15460,7 @@
     "title": "Neuralink",
     "iconKey": "Neuralink",
     "suggestion": "- Neuralink.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/Alink.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Alibaba.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16090,7 +16090,7 @@
     "title": "OnePiece",
     "iconKey": "OnePiece",
     "suggestion": "- OP.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16258,7 +16258,7 @@
     "title": "一加",
     "iconKey": "OnePlus",
     "suggestion": "- OnePlus.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16454,7 +16454,7 @@
     "title": "Oracle",
     "iconKey": "Oracle",
     "suggestion": "- Oracle.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Oracle_01.png",
     "isCombined": false,
     "buttons": [
       {
@@ -16706,7 +16706,7 @@
     "title": "PChome",
     "iconKey": "PChome",
     "suggestion": "- PChome.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PChome.png",
     "isCombined": false,
     "buttons": [
       {
@@ -17490,7 +17490,7 @@
     "title": "Pptvpplive",
     "iconKey": "Pptvpplive",
     "suggestion": "- Pptvpplive.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PPTV.png",
     "isCombined": false,
     "buttons": [
       {
@@ -18148,7 +18148,7 @@
     "title": "RARBG",
     "iconKey": "Rarbg",
     "suggestion": "- Rarbg.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/RARBG.png",
     "isCombined": false,
     "buttons": [
       {
@@ -18246,7 +18246,7 @@
     "title": "Realitykings",
     "iconKey": "Realitykings",
     "suggestion": "- Realitykings.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Alibaba.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19226,7 +19226,7 @@
     "title": "Selectel云",
     "iconKey": "Selectel",
     "suggestion": "- Selectel.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/select.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/ELE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19380,7 +19380,7 @@
     "title": "世纪超星",
     "iconKey": "ShiJiChaoXing",
     "suggestion": "- ShiJiChaoXing.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/chaoxing.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hao123.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19518,7 +19518,7 @@
   {
     "id": "Sina",
     "title": "新浪",
-    "iconKey": "新浪",
+    "iconKey": "Sina",
     "suggestion": "- Sina.list 单独使用。",
     "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/42/e5/8542e52a-823d-dcd4-8ed0-683a8f37ce94/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
     "isCombined": false,
@@ -19534,7 +19534,7 @@
     "title": "Singtaonewscorp",
     "iconKey": "Singtaonewscorp",
     "suggestion": "- Singtaonewscorp.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19632,7 +19632,7 @@
     "title": "Skyworth",
     "iconKey": "Skyworth",
     "suggestion": "- Skyworth.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Skyworth.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19898,7 +19898,7 @@
     "title": "Sohusogo",
     "iconKey": "Sohusogo",
     "suggestion": "- Sohusogo.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/sohu.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Sohu.png",
     "isCombined": false,
     "buttons": [
       {
@@ -19926,7 +19926,7 @@
     "title": "Sonemic",
     "iconKey": "Sonemic",
     "suggestion": "- Sonemic.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21270,7 +21270,7 @@
     "title": "TelegramNL",
     "iconKey": "TelegramNL",
     "suggestion": "- TelegramNL.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Telegram_01.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/ELE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21284,7 +21284,7 @@
     "title": "TelegramSG",
     "iconKey": "TelegramSG",
     "suggestion": "- TelegramSG.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Telegram_01.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/ELE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21298,7 +21298,7 @@
     "title": "TelegramUS",
     "iconKey": "TelegramUS",
     "suggestion": "- TelegramUS.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Telegram_01.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/Twoandz9/ELE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21368,7 +21368,7 @@
     "title": "TencentGames",
     "iconKey": "TencentGames",
     "suggestion": "- TencentGames.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Game_02.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TencentGames.png",
     "isCombined": false,
     "buttons": [
       {
@@ -21788,7 +21788,7 @@
     "title": "TikTok",
     "iconKey": "TikTok",
     "suggestion": "- TikTok.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/TikTok.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TikTok.png",
     "isCombined": false,
     "buttons": [
       {
@@ -22180,7 +22180,7 @@
     "title": "TruthSocial",
     "iconKey": "TruthSocial",
     "suggestion": "- TruthSocial.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/TruthSocial.png",
     "isCombined": false,
     "buttons": [
       {
@@ -22360,9 +22360,9 @@
   {
     "id": "Typekit",
     "title": "Adobe Fonts",
-    "iconKey": "Typekit",
+    "iconKey": "Adobe Fonts",
     "suggestion": "- Typekit.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Adobe.png",
     "isCombined": false,
     "buttons": [
       {
@@ -22796,7 +22796,7 @@
     "title": "V8 JavaScript引擎",
     "iconKey": "V8",
     "suggestion": "- V8.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/V6.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/V5.png",
     "isCombined": false,
     "buttons": [
       {
@@ -22978,7 +22978,7 @@
     "title": "VGTime游戏资讯",
     "iconKey": "Vgtime",
     "suggestion": "- Vgtime.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/vgTime.png",
     "isCombined": false,
     "buttons": [
       {
@@ -23174,7 +23174,7 @@
     "title": "Vodafone",
     "iconKey": "Vodafone",
     "suggestion": "- Vodafone.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/one.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ONE.png",
     "isCombined": false,
     "buttons": [
       {
@@ -23566,7 +23566,7 @@
     "title": "WB Games",
     "iconKey": "Wbgames",
     "suggestion": "- Wbgames.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Game_02.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/LPL/WBG.png",
     "isCombined": false,
     "buttons": [
       {
@@ -24560,7 +24560,7 @@
     "title": "Yahoo",
     "iconKey": "Yahoo",
     "suggestion": "- Yahoo.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Yahoo.png",
     "isCombined": false,
     "buttons": [
       {
@@ -24602,7 +24602,7 @@
     "title": "YiChe",
     "iconKey": "YiChe",
     "suggestion": "- YiChe.list 单独使用。",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/yiche.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Yiche.png",
     "isCombined": false,
     "buttons": [
       {
@@ -25498,7 +25498,7 @@
     "title": "科大讯飞",
     "iconKey": "iFlytek",
     "suggestion": "- iFlytek.list 单独使用。",
-    "icon": "",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/iFlytek.png",
     "isCombined": false,
     "buttons": [
       {
