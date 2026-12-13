@@ -673,28 +673,6 @@
     "_searchKeywords": "youtube (music) enhance 适用于 youtube & youtube music maasea sgmodule"
   },
   {
-    "name": "X(Twitter)网页版去广告",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module",
-    "category": "module",
-    "description": "移除网页版 X (Twitter) 广告。",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FSurge%2Fmodule%2FXWebAds.module",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "fromFMZ": false,
-    "fromZirawell": false,
-    "readmeIndex": 31,
-    "_searchKeywords": "x(twitter)网页版去广告 移除网页版 x (twitter) 广告。 fmz200 wool_scripts"
-  },
-  {
     "name": "哔哩哔哩增强",
     "rawURL": "https://raw.githubusercontent.com/kokoryh/Sparkle/master/release/surge/module/bilibili.sgmodule",
     "category": "module",
@@ -825,28 +803,6 @@
     "fromZirawell": false,
     "readmeIndex": 43,
     "_searchKeywords": "weibointl 移除开屏、瀑布流、趋势页、用户中心广告 iab0x00 proxyrules"
-  },
-  {
-    "name": "微博去广告&净化",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/weibo.module",
-    "category": "module",
-    "description": "去除常见的广告和部分多余的模块",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FSurge%2Fmodule%2Fweibo.module",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "fromFMZ": false,
-    "fromZirawell": false,
-    "readmeIndex": 45,
-    "_searchKeywords": "微博去广告&净化 去除常见的广告和部分多余的模块 fmz200 wool_scripts"
   },
   {
     "name": "贴吧去广告(>=iOS15)",
@@ -2544,7 +2500,7 @@
   },
   {
     "name": "本来生活",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partW/BenLaiShengHuo.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partB/BenLaiShengHuo.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -2556,7 +2512,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BenLaiShengHuo.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartW%2FBenLaiShengHuo.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartB%2FBenLaiShengHuo.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -4392,7 +4348,7 @@
   },
   {
     "name": "稿定设计",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partW/GaoDingDesign.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partG/GaoDingDesign.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -4404,7 +4360,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/GaoDingDesign.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartW%2FGaoDingDesign.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartG%2FGaoDingDesign.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -4744,7 +4700,7 @@
   },
   {
     "name": "广告联盟",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part!!/AffiliateMarketing.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partG/AffiliateMarketing.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -4756,7 +4712,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AffiliateMarketing.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart!!%2FAffiliateMarketing.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartG%2FAffiliateMarketing.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -7142,7 +7098,7 @@
   },
   {
     "name": "乐刻",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partB/LeKe.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partL/LeKe.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -7154,7 +7110,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/LeKe.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartB%2FLeKe.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartL%2FLeKe.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -7956,7 +7912,7 @@
   },
   {
     "name": "米读",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/MiDu.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MiDu.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -7968,7 +7924,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MiDu.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FMiDu.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FMiDu.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -8000,7 +7956,7 @@
   },
   {
     "name": "米游社",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/MiYouShe.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MiYouShe.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -8012,7 +7968,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MiYouShe.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FMiYouShe.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FMiYouShe.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -8880,7 +8836,7 @@
   },
   {
     "name": "全民生活",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/QuanMinShengHuo.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partQ/QuanMinShengHuo.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -8892,7 +8848,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/QuanMinShengHuo.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FQuanMinShengHuo.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartQ%2FQuanMinShengHuo.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -11102,7 +11058,7 @@
   },
   {
     "name": "微博去广告&净化",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/weibo.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partW/WeiBo.srmodule",
     "category": "module",
     "description": "去除常见的广告和部分多余的模块",
     "author": {
@@ -11114,7 +11070,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fweibo.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartW%2FWeiBo.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -12576,7 +12532,7 @@
   },
   {
     "name": "迅雷",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partT/Thunder.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Thunder.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -12588,7 +12544,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Thunder.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartT%2FThunder.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FThunder.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -13874,7 +13830,7 @@
   },
   {
     "name": "掌上京彩",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partB/ZhangShangJingCai.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partZ/ZhangShangJingCai.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -13886,7 +13842,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ZhangShangJingCai.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartB%2FZhangShangJingCai.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartZ%2FZhangShangJingCai.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -17218,7 +17174,7 @@
   },
   {
     "name": "X(Twitter)网页版去广告",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/XWebAds.srmodule",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/XWebAds.srmodule",
     "category": "module",
     "description": "移除网页版 X (Twitter) 广告。",
     "author": {
@@ -17230,7 +17186,7 @@
     "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/X.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2FXWebAds.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FXWebAds.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
@@ -32791,6 +32747,50 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "zuche 神州租车 - zuche zirawell r-store"
+  },
+  {
+    "name": "XWebAds",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module",
+    "category": "module",
+    "description": "XWebAds 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Ads.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FSurge%2Fmodule%2FXWebAds.module",
+    "isDubious": true,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 31,
+    "_searchKeywords": "xwebads xwebads 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "weibo",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/weibo.module",
+    "category": "module",
+    "description": "weibo 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Weibo-00.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FSurge%2Fmodule%2Fweibo.module",
+    "isDubious": true,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 45,
+    "_searchKeywords": "weibo weibo 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
     "name": "Epic 清晨  亮底色",
