@@ -585,6 +585,28 @@
     "_searchKeywords": "🅳🅴🆅🆃🅾🅾🅻 配置调试工具，以编辑参数的方式测试隐式参数及各项规则。新手用户不建议使用 lowertop shadowrocket-first"
   },
   {
+    "name": "🆂🅸🆁🅸🅻🅻🅼 Siri 大模型",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/SiriLLM.module",
+    "category": "module",
+    "description": "把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关。 支持 Grok / Claude / GPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商。 密钥和模型名可以在模块参数里填，也可以在设置面板里改：iOS 设置 → 千问 → 反馈与申诉。",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/icons/siri-llm.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSiriLLM.module",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 24,
+    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关。 支持 grok / claude / gpt / gemini / deepseek 和 openai 兼容中转，设置面板里还能添加自己的服务商。 密钥和模型名可以在模块参数里填，也可以在设置面板里改：ios 设置 → 千问 → 反馈与申诉。 lowertop shadowrocket-first"
+  },
+  {
     "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
     "category": "module",
@@ -603,7 +625,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 24,
+    "readmeIndex": 26,
     "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix lowertop shadowrocket-first"
   },
   {
@@ -625,7 +647,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 26,
+    "readmeIndex": 28,
     "_searchKeywords": "spotify premium 会员配置、首页与播放页去广告，集成歌词补全和双语翻译 reukix ukix"
   },
   {
@@ -647,7 +669,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 27,
+    "readmeIndex": 29,
     "_searchKeywords": "youtubenoads youtube enhance & adsblock iab0x00 proxyrules"
   },
   {
@@ -669,7 +691,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 28,
+    "readmeIndex": 30,
     "_searchKeywords": "youtube (music) enhance 适用于 youtube & youtube music maasea sgmodule"
   },
   {
@@ -691,7 +713,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 33,
+    "readmeIndex": 35,
     "_searchKeywords": "哔哩哔哩增强 拜托，没有广告的哔哩哔哩真的超酷的 kokoryh sparkle"
   },
   {
@@ -713,7 +735,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 35,
+    "readmeIndex": 37,
     "_searchKeywords": "biliintlclean 国际版哔哩，移除热搜、搜索发现，精简我的页面 iab0x00 proxyrules"
   },
   {
@@ -735,7 +757,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 37,
+    "readmeIndex": 39,
     "_searchKeywords": "didiclean 移除滴滴开屏广告，精简首页、底栏和我的页面 iab0x00 proxyrules"
   },
   {
@@ -757,7 +779,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 39,
+    "readmeIndex": 41,
     "_searchKeywords": "rednote 小红书去广告、去图片视频水印 iab0x00 proxyrules"
   },
   {
@@ -779,7 +801,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 41,
+    "readmeIndex": 43,
     "_searchKeywords": "nscheckin nodeseek自动签到及均值统计 iab0x00 proxyrules"
   },
   {
@@ -801,7 +823,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 43,
+    "readmeIndex": 45,
     "_searchKeywords": "weibointl 移除开屏、瀑布流、趋势页、用户中心广告 iab0x00 proxyrules"
   },
   {
@@ -815,7 +837,7 @@
       "username": "app2smile"
     },
     "authorAvatar": "https://github.com/app2smile.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/tieba.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Tieba.png",
     "sourceName": "rules",
     "sourceURL": "https://github.com/app2smile/rules",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fapp2smile%2Frules%2Fmaster%2Fmodule%2Ftieba.sgmodule",
@@ -823,7 +845,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 48,
+    "readmeIndex": 50,
     "_searchKeywords": "贴吧去广告(>=ios15) 260106;开屏广告;推荐和吧内帖子列表的直播及广告;详情页直播/关联商品/广告;看图模式广告;首页和帖子详情页右下角悬浮广告;部分吧内的置顶/最新中间的广告/head图片广告/head直播 app2smile rules"
   },
   {
@@ -845,7 +867,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 51,
+    "readmeIndex": 53,
     "_searchKeywords": "reddit 去广告 过滤推广, 关 nsfw 提示, 自动开启翻译(jq 版) qingrex loonkisssurge"
   },
   {
@@ -867,7 +889,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 53,
+    "readmeIndex": 55,
     "_searchKeywords": "sdgun 社区去广告 去开屏, 轮播等 qingrex loonkisssurge"
   },
   {
@@ -889,7 +911,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 55,
+    "readmeIndex": 57,
     "_searchKeywords": "sdgun 社区 tablet 访问 替换 user-agent, 修改 js/css, 允许不安全的图片/视频资源, 视频链接 vlc 播放 qingrex loonkisssurge"
   },
   {
@@ -911,7 +933,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 56,
+    "readmeIndex": 58,
     "_searchKeywords": "京东比价 京东app历史价格（商品详情页面触发）折线图 githubdulong script"
   },
   {
@@ -933,7 +955,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 58,
+    "readmeIndex": 60,
     "_searchKeywords": "京东比价 京东app历史价格（商品详情页面触发）表格 githubdulong script"
   },
   {
@@ -955,7 +977,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 59,
+    "readmeIndex": 61,
     "_searchKeywords": "机场流量查询 定时查询机场订阅链接的流量使用情况和到期时间（支持多地址 & 参数编辑） huskydsb shadowrocket"
   },
   {
@@ -977,7 +999,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 61,
+    "readmeIndex": 63,
     "_searchKeywords": "高德地图 2026-10-10 15:27:29 xiangwanguan shadowrocket-first"
   },
   {
@@ -999,7 +1021,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 63,
+    "readmeIndex": 65,
     "_searchKeywords": "一汽大众 2026-07-18 11:35:27 xiangwanguan shadowrocket-first"
   },
   {
@@ -1021,7 +1043,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 65,
+    "readmeIndex": 67,
     "_searchKeywords": "彩云天气 2026-10-10 09:37:55 xiangwanguan shadowrocket-first"
   },
   {
@@ -1043,7 +1065,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 67,
+    "readmeIndex": 69,
     "_searchKeywords": "小红书 2026-11-22 12:48:58 xiangwanguan shadowrocket-first"
   },
   {
@@ -1065,7 +1087,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 69,
+    "readmeIndex": 71,
     "_searchKeywords": "米家去广告 移除米家开屏、我的页面轮播推广及底栏活动图标 reukix ukix"
   },
   {
@@ -1087,7 +1109,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 71,
+    "readmeIndex": 73,
     "_searchKeywords": "闲鱼去广告 移除闲鱼广告 reukix ukix"
   },
   {
@@ -1109,7 +1131,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 73,
+    "readmeIndex": 75,
     "_searchKeywords": "京东去广告 兼容 url 参数与 post 路由、明文和 base64 响应，过滤开屏配置和推广楼层；正常业务响应原样放行。 reukix ukix"
   },
   {
@@ -1131,7 +1153,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 75,
+    "readmeIndex": 77,
     "_searchKeywords": "拼多多去广告 移除开屏广告。 reukix ukix"
   },
   {
@@ -1153,7 +1175,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 77,
+    "readmeIndex": 79,
     "_searchKeywords": "淘宝去广告 过滤淘宝开屏广告 reukix ukix"
   },
   {
@@ -1175,7 +1197,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 79,
+    "readmeIndex": 81,
     "_searchKeywords": "美团去广告 美团去广告, 告别烦人的垃圾广告 reukix ukix"
   },
   {
@@ -1197,7 +1219,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 81,
+    "readmeIndex": 83,
     "_searchKeywords": "小红书去广告 过滤信息流推广，移除图片及视频水印 reukix ukix"
   },
   {
@@ -28469,7 +28491,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FAlipay%2FG%2F%25E9%25AB%2598%25E5%25BE%25B7%25E6%2589%2593%25E8%25BD%25A6%2Famap.sgmodule",
@@ -32099,7 +32121,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FW%2F%25E6%25B2%2583%25E5%25B0%2594%25E7%258E%259B%2Fwalmart.sgmodule",
@@ -32767,7 +32789,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 31,
+    "readmeIndex": 33,
     "_searchKeywords": "xwebads xwebads 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
@@ -32789,7 +32811,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 45,
+    "readmeIndex": 47,
     "_searchKeywords": "weibo weibo 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
