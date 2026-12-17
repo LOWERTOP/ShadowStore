@@ -588,7 +588,7 @@
     "name": "🆂🅸🆁🅸🅻🅻🅼 Siri 大模型",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/SiriLLM.module",
     "category": "module",
-    "description": "把 Siri 的通用问答、画图、写作与视觉智能改成用你自己的大模型，支持单独启用各个功能。 支持 Grok / Claude / ChatGPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商。 密钥和模型名可以在模块参数里填，也可以在设置面板里改：iOS 设置 → 千问 → 反馈与申诉。 DeepSeek 可以打开联网搜索，回答附来源卡片。 Shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持部分主要功能。",
+    "description": "把 Siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：iOS 设置 → 千问 → 反馈与申诉。 Shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持部分主要功能。",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -604,7 +604,7 @@
     "fromFMZ": false,
     "fromZirawell": false,
     "readmeIndex": 24,
-    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能改成用你自己的大模型，支持单独启用各个功能。 支持 grok / claude / chatgpt / gemini / deepseek 和 openai 兼容中转，设置面板里还能添加自己的服务商。 密钥和模型名可以在模块参数里填，也可以在设置面板里改：ios 设置 → 千问 → 反馈与申诉。 deepseek 可以打开联网搜索，回答附来源卡片。 shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持部分主要功能。 lowertop shadowrocket-first"
+    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：ios 设置 → 千问 → 反馈与申诉。 shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持部分主要功能。 lowertop shadowrocket-first"
   },
   {
     "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
