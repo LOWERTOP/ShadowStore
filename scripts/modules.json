@@ -1311,28 +1311,6 @@
     "_searchKeywords": "178游戏网 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "18183游戏网",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part1/18183Game.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/18183Game.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart1%2F18183Game.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "18183游戏网 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "1905电影网",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part1/1905MovieNetwork.srmodule",
     "category": "module",
@@ -1617,28 +1595,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "555影视 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "58汽车",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part5/58Auto.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/58Auto.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart5%2F58Auto.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "58汽车 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "58同城",
@@ -5269,28 +5225,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "和风天气 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "和讯网",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partH/Hexun.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hexun.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartH%2FHexun.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "和讯网 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "盒马",
@@ -9275,50 +9209,6 @@
     "_searchKeywords": "少数派 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "深圳通",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/ShenZhenTong.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ShenZhenTong.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartS%2FShenZhenTong.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "深圳通 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "什么值得买",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/SMZDM.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/smzdm.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartS%2FSMZDM.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "什么值得买 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "神马",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/ShenMa.srmodule",
     "category": "module",
@@ -9405,28 +9295,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "盛趣游戏 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "识货",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/ShiHuo.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ShiHuo.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartS%2FShiHuo.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "识货 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "世纪佳缘",
@@ -11651,28 +11519,6 @@
     "_searchKeywords": "小合拓展 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "小红书",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Xiaohongshu.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FXiaohongshu.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "小红书 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "小桔科技",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/XiaoJuTechnology.srmodule",
     "category": "module",
@@ -13629,28 +13475,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "元聚网络（漫画岛，追书神器，甜瓜小说） 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "猿辅导",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partY/YuanFuDao.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YuanFuDao.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartY%2FYuanFuDao.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "猿辅导 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "云宝宝大数据",
@@ -19725,28 +19549,6 @@
     "_searchKeywords": "鳳凰秀 - fengshows 鳳凰秀-鳳凰衛視官方客戶端 zirawell r-store"
   },
   {
-    "name": "福享太平 - TAIPING",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/F/%E7%A6%8F%E4%BA%AB%E5%A4%AA%E5%B9%B3/taiping.sgmodule",
-    "category": "module",
-    "description": "福享太平",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/taiping.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FF%2F%25E7%25A6%258F%25E4%25BA%25AB%25E5%25A4%25AA%25E5%25B9%25B3%2Ftaiping.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "福享太平 - taiping 福享太平 zirawell r-store"
-  },
-  {
     "name": "富途牛牛 - FUTUNN",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/F/%E5%AF%8C%E9%80%94%E7%89%9B%E7%89%9B/futunn.sgmodule",
     "category": "module",
@@ -20869,28 +20671,6 @@
     "_searchKeywords": "极简汇率 - tratao 极简汇率 - 让货币流通更简单 zirawell r-store"
   },
   {
-    "name": "嘉会医疗 - JIAHUI",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/J/%E5%98%89%E4%BC%9A%E5%8C%BB%E7%96%97/jiahui.sgmodule",
-    "category": "module",
-    "description": "嘉会医疗",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/jiahui.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FJ%2F%25E5%2598%2589%25E4%25BC%259A%25E5%258C%25BB%25E7%2596%2597%2Fjiahui.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "嘉会医疗 - jiahui 嘉会医疗 zirawell r-store"
-  },
-  {
     "name": "驾考宝典 - KAKAMOBI",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/J/%E9%A9%BE%E8%80%83%E5%AE%9D%E5%85%B8/kakamobi.sgmodule",
     "category": "module",
@@ -21131,28 +20911,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "今日头条 - toutiao 今日头条 zirawell r-store"
-  },
-  {
-    "name": "金山词霸 - ICIBA",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/J/%E9%87%91%E5%B1%B1%E8%AF%8D%E9%9C%B8/iciba.sgmodule",
-    "category": "module",
-    "description": "金山词霸-高中四六级考研等英语学习软件",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/iciba.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FJ%2F%25E9%2587%2591%25E5%25B1%25B1%25E8%25AF%258D%25E9%259C%25B8%2Ficiba.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "金山词霸 - iciba 金山词霸-高中四六级考研等英语学习软件 zirawell r-store"
   },
   {
     "name": "金十数据 - JIN10",
@@ -21791,28 +21549,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "懒人听书 - yyting 懒人听书-热门有声小说听相声广播fm zirawell r-store"
-  },
-  {
-    "name": "乐播投屏 - HPPLAY",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/L/%E4%B9%90%E6%92%AD%E6%8A%95%E5%B1%8F/hpplay.sgmodule",
-    "category": "module",
-    "description": "乐播投屏 - 屏幕镜像&多屏互动会议投屏神器",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/hpplay.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FL%2F%25E4%25B9%2590%25E6%2592%25AD%25E6%258A%2595%25E5%25B1%258F%2Fhpplay.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "乐播投屏 - hpplay 乐播投屏 - 屏幕镜像&多屏互动会议投屏神器 zirawell r-store"
   },
   {
     "name": "乐橙 - LECHANGE",
@@ -23571,7 +23307,7 @@
     "fromMyRepo": false,
     "fromFMZ": false,
     "fromZirawell": true,
-    "readmeIndex": 1,
+    "readmeIndex": 99999,
     "_searchKeywords": "全部-广告拦截合集 某些规则要清除缓存或者重新安装app，拦截广告才会生效！ zirawell r-store"
   },
   {
@@ -24035,28 +23771,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "什么值得买 - smzdm 什么值得买 zirawell r-store"
-  },
-  {
-    "name": "神仙外企 - SXWQ",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/S/%E7%A5%9E%E4%BB%99%E5%A4%96%E4%BC%81/sxwq.sgmodule",
-    "category": "module",
-    "description": "神仙外企-专业外企求职招聘APP",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/sxwq.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FS%2F%25E7%25A5%259E%25E4%25BB%2599%25E5%25A4%2596%25E4%25BC%2581%2Fsxwq.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "神仙外企 - sxwq 神仙外企-专业外企求职招聘app zirawell r-store"
   },
   {
     "name": "神州专车 - SZZC",
@@ -25419,7 +25133,7 @@
     "fromMyRepo": false,
     "fromFMZ": false,
     "fromZirawell": true,
-    "readmeIndex": 3,
+    "readmeIndex": 99999,
     "_searchKeywords": "微信小程序-广告拦截合集 某些规则要清除缓存或者重新安装app，拦截广告才会生效！ zirawell r-store"
   },
   {
@@ -26039,28 +25753,6 @@
     "_searchKeywords": "小米商城 - mishop 小米商城 zirawell r-store"
   },
   {
-    "name": "小米音箱 - XIAOAISOUND",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/X/%E5%B0%8F%E7%B1%B3%E9%9F%B3%E7%AE%B1/xiaoaisound.sgmodule",
-    "category": "module",
-    "description": "小米音箱",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/xiaoaisound.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E7%25B1%25B3%25E9%259F%25B3%25E7%25AE%25B1%2Fxiaoaisound.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "小米音箱 - xiaoaisound 小米音箱 zirawell r-store"
-  },
-  {
     "name": "小米有品 - MIYOUPIN",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/X/%E5%B0%8F%E7%B1%B3%E6%9C%89%E5%93%81/miyoupin.sgmodule",
     "category": "module",
@@ -26103,28 +25795,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "小牛电动 - niu 小牛电动 zirawell r-store"
-  },
-  {
-    "name": "小佩宠物 - PETKIT",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/X/%E5%B0%8F%E4%BD%A9%E5%AE%A0%E7%89%A9/petkit.sgmodule",
-    "category": "module",
-    "description": "小佩宠物",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/petkit.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E4%25BD%25A9%25E5%25AE%25A0%25E7%2589%25A9%2Fpetkit.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "小佩宠物 - petkit 小佩宠物 zirawell r-store"
   },
   {
     "name": "小鹏汽车 - XPENG",
@@ -27513,28 +27183,6 @@
     "_searchKeywords": "掌上公交 - zsgj 掌上公交-精准实时公交车地铁查询 zirawell r-store"
   },
   {
-    "name": "掌上京彩 - BOBCC",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E6%8E%8C%E4%B8%8A%E4%BA%AC%E5%BD%A9/bobcc.sgmodule",
-    "category": "module",
-    "description": "掌上京彩",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/bobcc.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E6%258E%258C%25E4%25B8%258A%25E4%25BA%25AC%25E5%25BD%25A9%2Fbobcc.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "掌上京彩 - bobcc 掌上京彩 zirawell r-store"
-  },
-  {
     "name": "掌上鹿城 - ZSLC",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E6%8E%8C%E4%B8%8A%E9%B9%BF%E5%9F%8E/zslc.sgmodule",
     "category": "module",
@@ -27751,7 +27399,7 @@
     "fromMyRepo": false,
     "fromFMZ": false,
     "fromZirawell": true,
-    "readmeIndex": 4,
+    "readmeIndex": 99999,
     "_searchKeywords": "支付宝小程序-广告拦截合集 某些规则要清除缓存或者重新安装app，拦截广告才会生效！ zirawell r-store"
   },
   {
@@ -27885,28 +27533,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "中国电信 - 189 中国电信-全国统一官方服务平台 zirawell r-store"
-  },
-  {
-    "name": "中国工商银行 - ICBC",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C/icbc.sgmodule",
-    "category": "module",
-    "description": "中国工商银行",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/icbc.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E4%25B8%25AD%25E5%259B%25BD%25E5%25B7%25A5%25E5%2595%2586%25E9%2593%25B6%25E8%25A1%258C%2Ficbc.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "中国工商银行 - icbc 中国工商银行 zirawell r-store"
   },
   {
     "name": "中国广电 - 10099",
@@ -28521,7 +28147,7 @@
     "fromMyRepo": false,
     "fromFMZ": false,
     "fromZirawell": true,
-    "readmeIndex": 2,
+    "readmeIndex": 99999,
     "_searchKeywords": "app-广告拦截合集 某些规则要清除缓存或者重新安装app，拦截广告才会生效！ zirawell r-store"
   },
   {
@@ -28611,28 +28237,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "bccc 交通银行信用卡 - bccc zirawell r-store"
-  },
-  {
-    "name": "bestwehotel",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/J/%E9%94%A6%E6%B1%9F%E9%85%92%E5%BA%97%E9%A2%84%E5%AE%9A/bestwehotel.sgmodule",
-    "category": "module",
-    "description": "锦江酒店预定 - BESTWEHOTEL",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FJ%2F%25E9%2594%25A6%25E6%25B1%259F%25E9%2585%2592%25E5%25BA%2597%25E9%25A2%2584%25E5%25AE%259A%2Fbestwehotel.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "bestwehotel 锦江酒店预定 - bestwehotel zirawell r-store"
   },
   {
     "name": "blibee",
@@ -29291,7 +28895,7 @@
     "fromMyRepo": false,
     "fromFMZ": false,
     "fromZirawell": true,
-    "readmeIndex": 0,
+    "readmeIndex": 99999,
     "_searchKeywords": "divineengine redirect google search service redirect http to https zirawell r-store"
   },
   {
@@ -29381,28 +28985,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "e充电 - echargenet e充电-新能源电动汽车出行充电app zirawell r-store"
-  },
-  {
-    "name": "e代驾 - EDAIJIA",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/E/e%E4%BB%A3%E9%A9%BE/edaijia.sgmodule",
-    "category": "module",
-    "description": "e代驾",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/edaijia.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FE%2Fe%25E4%25BB%25A3%25E9%25A9%25BE%2Fedaijia.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "e代驾 - edaijia e代驾 zirawell r-store"
   },
   {
     "name": "ejoy",
@@ -30261,28 +29843,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "jiediankeji 街电 - jiediankeji zirawell r-store"
-  },
-  {
-    "name": "jtexpress",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/J/%E6%9E%81%E5%85%94%E5%BF%AB%E9%80%92/jtexpress.sgmodule",
-    "category": "module",
-    "description": "极兔快递 - JTEXPRESS",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FJ%2F%25E6%259E%2581%25E5%2585%2594%25E5%25BF%25AB%25E9%2580%2592%2Fjtexpress.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "jtexpress 极兔快递 - jtexpress zirawell r-store"
   },
   {
     "name": "ke",
@@ -32771,6 +32331,380 @@
     "_searchKeywords": "zuche 神州租车 - zuche zirawell r-store"
   },
   {
+    "name": "18183Game",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part1/18183Game.srmodule",
+    "category": "module",
+    "description": "18183Game 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/18183Game.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart1%2F18183Game.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "18183game 18183game 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "58Auto",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part5/58Auto.srmodule",
+    "category": "module",
+    "description": "58Auto 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/58Auto.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart5%2F58Auto.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "58auto 58auto 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "bestwehotel",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/J/%E9%94%A6%E6%B1%9F%E9%85%92%E5%BA%97%E9%A2%84%E5%AE%9A/bestwehotel.sgmodule",
+    "category": "module",
+    "description": "bestwehotel 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FJ%2F%25E9%2594%25A6%25E6%25B1%259F%25E9%2585%2592%25E5%25BA%2597%25E9%25A2%2584%25E5%25AE%259A%2Fbestwehotel.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "bestwehotel bestwehotel 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "bobcc",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E6%8E%8C%E4%B8%8A%E4%BA%AC%E5%BD%A9/bobcc.sgmodule",
+    "category": "module",
+    "description": "bobcc 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/bobcc.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E6%258E%258C%25E4%25B8%258A%25E4%25BA%25AC%25E5%25BD%25A9%2Fbobcc.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "bobcc bobcc 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "edaijia",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/E/e%E4%BB%A3%E9%A9%BE/edaijia.sgmodule",
+    "category": "module",
+    "description": "edaijia 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/eDaiJia.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FE%2Fe%25E4%25BB%25A3%25E9%25A9%25BE%2Fedaijia.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "edaijia edaijia 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "Hexun",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partH/Hexun.srmodule",
+    "category": "module",
+    "description": "Hexun 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Hexun.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartH%2FHexun.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "hexun hexun 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "hpplay",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/L/%E4%B9%90%E6%92%AD%E6%8A%95%E5%B1%8F/hpplay.sgmodule",
+    "category": "module",
+    "description": "hpplay 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/hpplay.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FL%2F%25E4%25B9%2590%25E6%2592%25AD%25E6%258A%2595%25E5%25B1%258F%2Fhpplay.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "hpplay hpplay 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "icbc",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C/icbc.sgmodule",
+    "category": "module",
+    "description": "icbc 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/icbc.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E4%25B8%25AD%25E5%259B%25BD%25E5%25B7%25A5%25E5%2595%2586%25E9%2593%25B6%25E8%25A1%258C%2Ficbc.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "icbc icbc 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "iciba",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/J/%E9%87%91%E5%B1%B1%E8%AF%8D%E9%9C%B8/iciba.sgmodule",
+    "category": "module",
+    "description": "iciba 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/iciba.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FJ%2F%25E9%2587%2591%25E5%25B1%25B1%25E8%25AF%258D%25E9%259C%25B8%2Ficiba.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "iciba iciba 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "jiahui",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/J/%E5%98%89%E4%BC%9A%E5%8C%BB%E7%96%97/jiahui.sgmodule",
+    "category": "module",
+    "description": "jiahui 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/jiahui.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FJ%2F%25E5%2598%2589%25E4%25BC%259A%25E5%258C%25BB%25E7%2596%2597%2Fjiahui.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "jiahui jiahui 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "jtexpress",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/J/%E6%9E%81%E5%85%94%E5%BF%AB%E9%80%92/jtexpress.sgmodule",
+    "category": "module",
+    "description": "jtexpress 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FJ%2F%25E6%259E%2581%25E5%2585%2594%25E5%25BF%25AB%25E9%2580%2592%2Fjtexpress.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "jtexpress jtexpress 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "petkit",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/X/%E5%B0%8F%E4%BD%A9%E5%AE%A0%E7%89%A9/petkit.sgmodule",
+    "category": "module",
+    "description": "petkit 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/petkit.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E4%25BD%25A9%25E5%25AE%25A0%25E7%2589%25A9%2Fpetkit.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "petkit petkit 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "ShenZhenTong",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/ShenZhenTong.srmodule",
+    "category": "module",
+    "description": "ShenZhenTong 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ShenZhenTong.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartS%2FShenZhenTong.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "shenzhentong shenzhentong 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "ShiHuo",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/ShiHuo.srmodule",
+    "category": "module",
+    "description": "ShiHuo 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ShiHuo.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartS%2FShiHuo.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "shihuo shihuo 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "SMZDM",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partS/SMZDM.srmodule",
+    "category": "module",
+    "description": "SMZDM 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/smzdm.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartS%2FSMZDM.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "smzdm smzdm 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "sxwq",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/S/%E7%A5%9E%E4%BB%99%E5%A4%96%E4%BC%81/sxwq.sgmodule",
+    "category": "module",
+    "description": "sxwq 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/sxwq.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FS%2F%25E7%25A5%259E%25E4%25BB%2599%25E5%25A4%2596%25E4%25BC%2581%2Fsxwq.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "sxwq sxwq 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "taiping",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/F/%E7%A6%8F%E4%BA%AB%E5%A4%AA%E5%B9%B3/taiping.sgmodule",
+    "category": "module",
+    "description": "taiping 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/taiping.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FF%2F%25E7%25A6%258F%25E4%25BA%25AB%25E5%25A4%25AA%25E5%25B9%25B3%2Ftaiping.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "taiping taiping 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
     "name": "XWebAds",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module",
     "category": "module",
@@ -32813,6 +32747,72 @@
     "fromZirawell": false,
     "readmeIndex": 47,
     "_searchKeywords": "weibo weibo 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "xiaoaisound",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/X/%E5%B0%8F%E7%B1%B3%E9%9F%B3%E7%AE%B1/xiaoaisound.sgmodule",
+    "category": "module",
+    "description": "xiaoaisound 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/xiaoaisound.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E7%25B1%25B3%25E9%259F%25B3%25E7%25AE%25B1%2Fxiaoaisound.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "xiaoaisound xiaoaisound 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "Xiaohongshu",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Xiaohongshu.srmodule",
+    "category": "module",
+    "description": "Xiaohongshu 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FXiaohongshu.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "xiaohongshu xiaohongshu 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "YuanFuDao",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partY/YuanFuDao.srmodule",
+    "category": "module",
+    "description": "YuanFuDao 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YuanFuDao.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartY%2FYuanFuDao.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "yuanfudao yuanfudao 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
     "name": "Epic 清晨  亮底色",
