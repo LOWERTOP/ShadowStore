@@ -1944,7 +1944,7 @@
       }
     })();
 
-    const CACHE_VERSION = "202612011200";
+    const CACHE_VERSION = "202612250910";
     const CONFIG = {
       DATA_JSON_URL: "https://shadowstore.dpdns.org/scripts/modules.json",
       DATA_FALLBACK_URLS: [
@@ -2110,7 +2110,7 @@
         name: "懒人配置",
         description: "懒人配置是开箱即用的配置文件，设有常用的分流代理分组，其他设置也经过了精心调整，同时还备注了详尽的注释说明，是除默认配置外首推的配置文件。",
         primaryBtnText: "安装配置",
-        icon: "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/refs/heads/main/img/Shadowrocket.png",
+        icon: "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/Shadowrocket.png",
         author: { name: "LOWERTOP", url: "https://github.com/LOWERTOP", username: "LOWERTOP" },
         authorAvatar: "https://github.com/LOWERTOP.png?size=64",
         sourceName: "Shadowrocket",
@@ -2424,13 +2424,35 @@
       return url;
     }
 
-    modulesContainer.addEventListener("error", (e) => {
-      const target = e.target;
-      if (target && target.tagName === "IMG") {
-        const fallback = target.dataset.fallback;
-        if (fallback && target.src !== fallback) { target.src = fallback; }
+
+    function toJsDelivrMirror(url) {
+      try {
+        const parsed = new URL(url);
+        if (parsed.hostname !== "raw.githubusercontent.com") return "";
+        const parts = parsed.pathname.split("/").filter(Boolean);
+        if (parts.length < 4) return "";
+        let [owner, repo, branch, ...rest] = parts;
+        if (branch === "refs" && rest[0] === "heads") { branch = rest[1]; rest = rest.slice(2); }
+        if (!branch || !rest.length) return "";
+        return `https://cdn.jsdelivr.net/gh/${owner}/${repo}@${branch}/${rest.join("/")}`;
+      } catch { return ""; }
+    }
+
+    function handleIconError(target) {
+      if (!target || target.tagName !== "IMG") return;
+      if (!target.dataset.mirrorTried) {
+        const mirror = toJsDelivrMirror(target.src);
+        if (mirror && mirror !== target.src) {
+          target.dataset.mirrorTried = "1";
+          target.src = mirror;
+          return;
+        }
       }
-    }, true);
+      const fallback = target.dataset.fallback;
+      if (fallback && target.src !== fallback) { target.src = fallback; }
+    }
+
+    document.addEventListener("error", (e) => handleIconError(e.target), true);
 
     modulesContainer.addEventListener("click", async (e) => {
       const copyBtn = e.target.closest(".copy-btn");

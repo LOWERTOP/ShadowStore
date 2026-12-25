@@ -74,7 +74,7 @@ function isInvalidOr404(text) {
 function normalizeRawURL(url) {
   if (!url) return "";
   let value = url.trim().replace(/^<|>$/g, "").replace(/&amp;/g, "&");
-  value = value.replace(/\\([#_~`*])/g, "$1");
+  value = value.replace(/\\([#_~`*:])/g, "$1").replace(/\\\//g, "/");
 
   if (value.includes("url=")) {
     const match = value.match(/[?&]url=([^&]+)/i) || value.match(/url=([^&]+)/i);
@@ -98,7 +98,7 @@ function normalizeRawURL(url) {
 
   try {
     const parsed = new URL(value);
-    if (parsed.hostname === "raw.githubusercontent.com") return parsed.href;
+    if (parsed.hostname === "raw.githubusercontent.com") { parsed.pathname = parsed.pathname.replace(/^(\/[^/]+\/[^/]+)\/refs\/heads\//, "$1/"); return parsed.href; }
     if (parsed.hostname === "github.com") {
       const parts = parsed.pathname.split("/").filter(Boolean);
       const rawIndex = parts.indexOf("raw") !== -1 ? parts.indexOf("raw") : parts.indexOf("blob");
@@ -227,7 +227,7 @@ async function fetchZirawellModules() {
 
 function resolveIconURL(icon, rawURL) {
   if (!icon) return "";
-  icon = icon.trim();
+  icon = icon.trim().replace(/\\:/g, ":").replace(/\\\//g, "/");
   if (icon.startsWith("data:")) return icon;
   if (/^https?:\/\//i.test(icon)) return normalizeRawURL(icon);
 
@@ -845,7 +845,7 @@ function getTopMoreCards() {
       name: "使用手册",
       description: "Shadowrocket 使用手册与进阶配置指南，系统收录了协议配置、规则分流、解密等全方位软件设置说明与知识词条。",
       primaryBtnText: "查阅手册",
-      icon: "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/refs/heads/main/img/Shadowrocket.png",
+      icon: "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/Shadowrocket.png",
       author: {
         name: "LOWERTOP",
         url: "https://github.com/LOWERTOP",
@@ -1041,7 +1041,28 @@ async function main() {
   const allMoreItems = [...topMoreCards, ...autoMoreItems];
 
   // 3. 汇总所有资源
+
+async function validateIconLinks(resources) {
+  const targets = resources.filter(r => r.icon && /^https:\/\//i.test(r.icon));
+  let idx = 0, cleared = 0;
+  async function worker() {
+    while (idx < targets.length) {
+      const item = targets[idx++];
+      try {
+        const res = await fetchWithTimeout(item.icon, { method: "HEAD" }, 8000);
+        if (res.status === 404 || res.status === 410) {
+          item.icon = getMatchedIcon(item.name || "") || "";
+          cleared++;
+        }
+      } catch { /* transient failure: keep icon, frontend mirror fallback covers it */ }
+    }
+  }
+  await Promise.all(Array.from({ length: 20 }, worker));
+  console.log(`🖼️ 图标死链校验完成: 检查 ${targets.length} 条, 清除死链 ${cleared} 条`);
+}
+
   const finalResources = [...sortedResult, ...colorItems, ...allMoreItems];
+  await validateIconLinks(finalResources);
   validateOutputData(finalResources);
 
   fs.writeFileSync(tempPath, JSON.stringify(finalResources, null, 2), "utf-8");
