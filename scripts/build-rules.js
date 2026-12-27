@@ -16,6 +16,7 @@ const BATCH_SIZE = 15;
 const MAX_RETRIES = 2;
 
 async function fetchWithRetry(url, options = {}, retries = MAX_RETRIES) {
+  let lastRes = null;
   for (let i = 0; i <= retries; i++) {
     try {
       const headers = { ...options.headers };
@@ -23,15 +24,37 @@ async function fetchWithRetry(url, options = {}, retries = MAX_RETRIES) {
         headers['Authorization'] = `Bearer ${process.env.GITHUB_TOKEN}`;
         headers['User-Agent'] = 'ShadowStore-Rules-Builder';
       }
-      const res = await fetch(url, { ...options, headers });
-      if (res.ok) return res;
-      if (res.status === 404) return res;
+      const res = await fetch(url, {
+        ...options,
+        headers,
+        signal: options.signal || AbortSignal.timeout(15000)
+      });
+      if (res.ok || res.status === 404) return res;
+      lastRes = res;
+      if (i === retries) break;
+      let waitMs = 600 * Math.pow(2, i) + Math.random() * 400;
+      if (res.status === 403 || res.status === 429) {
+        const retryAfter = Number(res.headers.get('retry-after'));
+        const resetAt = Number(res.headers.get('x-ratelimit-reset'));
+        if (retryAfter > 0) waitMs = retryAfter * 1000;
+        else if (resetAt > 0) waitMs = Math.max(waitMs, resetAt * 1000 - Date.now());
+        waitMs = Math.min(waitMs, 120000);
+      }
+      console.warn(`⚠️ 请求失败 HTTP ${res.status}，${Math.round(waitMs / 1000)} 秒后重试 (${i + 1}/${retries}): ${url}`);
+      await new Promise(r => setTimeout(r, waitMs));
     } catch (e) {
-      if (i === retries) throw e;
-      await new Promise(r => setTimeout(r, 600 * Math.pow(2, i)));
+      if (i === retries) {
+        console.error(`::error::请求异常（已重试 ${retries} 次）: ${url} — ${e.message}`);
+        throw e;
+      }
+      await new Promise(r => setTimeout(r, 600 * Math.pow(2, i) + Math.random() * 400));
     }
   }
-  return null;
+  if (lastRes) {
+    const body = await lastRes.clone().text().catch(() => '');
+    console.error(`::error::请求失败 HTTP ${lastRes.status}（已重试 ${retries} 次）: ${url} — ${body.slice(0, 300)}`);
+  }
+  return lastRes;
 }
 
 // 服务元数据：小写服务名 -> { chinese_name, icon_url }，源自 SynlenceRule tools/meta.json

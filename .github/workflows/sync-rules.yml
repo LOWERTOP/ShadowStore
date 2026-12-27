@@ -32,6 +32,8 @@ jobs:
           node-version: '22'
 
       - name: Run Rules Synchronization Script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/build-rules.js
 
       - name: Commit and Push Changes
@@ -39,4 +41,9 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add scripts/rules.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(rules): 自动同步规则与数据 [skip ci]" && git push)
+          if git diff --staged --quiet; then
+            echo "数据无变动，跳过提交。"
+          else
+            git commit -m "chore(rules): 自动同步规则与数据 [skip ci]"
+            git push origin main || (git pull --rebase origin main && git push origin main)
+          fi
