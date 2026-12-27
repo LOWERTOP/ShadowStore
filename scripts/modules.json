@@ -82,7 +82,7 @@
     "name": "🆈🅾🆄🆃🆄🅱🅴 双语字幕",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/YouTubSub.module",
     "category": "module",
-    "description": "拦截 YouTube 原文字幕并实时翻译，内置多引擎自动回退（Google GTX -> Google Dict -> MyMemory），支持双语/仅译文、目标语言及短缓存去重。",
+    "description": "拦截 YouTube 原文字幕并实时翻译，内置五级引擎自动回退（百度 API -> Edge -> 腾讯 TranSmart -> Google GTX -> Google Dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -98,7 +98,7 @@
     "fromFMZ": false,
     "fromZirawell": false,
     "readmeIndex": 1,
-    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语字幕 拦截 youtube 原文字幕并实时翻译，内置多引擎自动回退（google gtx -> google dict -> mymemory），支持双语/仅译文、目标语言及短缓存去重。 lowertop shadowrocket-first"
+    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语字幕 拦截 youtube 原文字幕并实时翻译，内置五级引擎自动回退（百度 api -> edge -> 腾讯 transmart -> google gtx -> google dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。 lowertop shadowrocket-first"
   },
   {
     "name": "🅷🅾🅽🅶🅶🆄🅾 红果果皮箱",
