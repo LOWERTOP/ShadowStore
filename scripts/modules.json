@@ -79,6 +79,28 @@
     "_searchKeywords": "🅳🅸🆂🅲🅾🆁🅳 discord 自动翻译 调用 google 翻译为 discord 历史消息生成双语对照，支持自定义翻译条目数量、目标语言及对应旗帜；新消息可能需重新进入频道触发刷新 lowertop shadowrocket-first"
   },
   {
+    "name": "🆈🅾🆄🆃🆄🅱🅴 双语字幕",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/YouTubSub.module",
+    "category": "module",
+    "description": "拦截 YouTube 原文字幕并调用 Google 翻译，支持在参数编辑内自定义双语/仅译文模式及目标语言。",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/YouTube_01.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FYouTubSub.module",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 1,
+    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语字幕 拦截 youtube 原文字幕并调用 google 翻译，支持在参数编辑内自定义双语/仅译文模式及目标语言。 lowertop shadowrocket-first"
+  },
+  {
     "name": "🅷🅾🅽🅶🅶🆄🅾 红果果皮箱",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/HongGuo.module",
     "category": "module",
@@ -97,7 +119,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 1,
+    "readmeIndex": 2,
     "_searchKeywords": "🅷🅾🅽🅶🅶🆄🅾 红果果皮箱 红果短剧去除部分广告。模块仅为自用，不承诺完全去除相应服务的广告 lowertop shadowrocket-first"
   },
   {
@@ -119,7 +141,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 2,
+    "readmeIndex": 3,
     "_searchKeywords": "🅲🅻🅴🅰🅽🅴🆁 红果短剧、包子漫画网页、小蚁摄像机、德施曼、pinterest 等去广告。模块仅为自用，不承诺完全去除相应服务的广告 lowertop shadowrocket-first"
   },
   {
@@ -141,7 +163,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 3,
+    "readmeIndex": 4,
     "_searchKeywords": "🅲🆃🆁🅸🅿🅰🅳 携程去广告 过滤携程 app 的开屏广告、首页弹窗和信息流广告，并可拦截广告埋点等。支持编辑参数，开屏、弹窗、信息流等去广告功能均可通过参数独立开关，默认全部开启 lowertop shadowrocket-first"
   },
   {
@@ -163,7 +185,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 4,
+    "readmeIndex": 5,
     "_searchKeywords": "🆃🅴🅻🅳🅰🅿🅿 特来电增强 阻断开屏广告聚合与各家广告 sdk，屏蔽 app 广告位接口，可选屏蔽福利中心与电站详情推广位、统计埋点，支持编辑参数 lowertop shadowrocket-first"
   },
   {
@@ -185,7 +207,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 5,
+    "readmeIndex": 6,
     "_searchKeywords": "🆁🅴🆂🅸🅽🅿🆁 米家3d打印增强 支持自定义隐藏底栏各个按钮、净化个人主页徽章装扮 lowertop shadowrocket-first"
   },
   {
@@ -207,7 +229,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 6,
+    "readmeIndex": 7,
     "_searchKeywords": "🅲🅰🅳🆅🅸🅴🆆 浩辰cad看图王 移除开屏广告、视频广告、横幅内容等。模块为自用，不承诺完全去除广告 lowertop shadowrocket-first"
   },
   {
@@ -229,7 +251,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 7,
+    "readmeIndex": 8,
     "_searchKeywords": "🆀🅸🅽🅶🅰🅿🅿 qing 净化增强 移除开屏广告、阻断火山引擎与 mobtech 隐私追踪、禁用 httpdns。支持在编辑参数页面启用本地解锁真实视界、隐身消息配额满载、动态媒体下载解锁、强制透视附近的人隐身活跃状态及实验性测试增加地图位置切换限制次数 lowertop shadowrocket-first"
   },
   {
@@ -251,7 +273,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 8,
+    "readmeIndex": 9,
     "_searchKeywords": "🅲🅼🅲🅲🅸🆃🆅 移动直播解析 有参数编辑功能。中国移动itv平台中的部分域名在非移动网络下会被解析到cf的dns服务ip上，导致无法访问，本模块根据pixman大佬coding自制dns的解决方案所制作，应该可以解决这个问题 lowertop shadowrocket-first"
   },
   {
@@ -273,7 +295,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 9,
+    "readmeIndex": 10,
     "_searchKeywords": "🆃🅾🅿🅼🅾🅳🆂 deepseek 本模块主要为 deepseek 进行分流，可使用其他登录方式注册和登录，并尝试屏蔽上传信息的地址 lowertop shadowrocket-first"
   },
   {
@@ -295,7 +317,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 10,
+    "readmeIndex": 11,
     "_searchKeywords": "🆃🅾🅿🅼🅾🅳🆂 talkatone talkatone 日常使用模块，需进入参数编辑详细设置 lowertop shadowrocket-first"
   },
   {
@@ -317,30 +339,8 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 11,
-    "_searchKeywords": "🅴🅼🅱🆈🅺🅸🆃 emby模块 编辑参数以设置分流策略 lowertop shadowrocket-first"
-  },
-  {
-    "name": "🆆🅸🅵🅸🆅🅾🅲 HK Call",
-    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/WiFiCallingHK.sgmodule",
-    "category": "module",
-    "description": "香港 SIM 卡 Wi-Fi Calling 配置规则，本规则适用于 CSL、CMHK、3 HK 的香港 SIM 卡的 Wi-Fi Calling 功能，分流节点须是香港节点",
-    "author": {
-      "name": "LOWERTOP",
-      "url": "https://github.com/LOWERTOP",
-      "username": "LOWERTOP"
-    },
-    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
-    "icon": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/img/WiFi_calling.png",
-    "sourceName": "Shadowrocket-First",
-    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FWiFiCallingHK.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "fromFMZ": false,
-    "fromZirawell": false,
     "readmeIndex": 12,
-    "_searchKeywords": "🆆🅸🅵🅸🆅🅾🅲 hk call 香港 sim 卡 wi-fi calling 配置规则，本规则适用于 csl、cmhk、3 hk 的香港 sim 卡的 wi-fi calling 功能，分流节点须是香港节点 lowertop shadowrocket-first"
+    "_searchKeywords": "🅴🅼🅱🆈🅺🅸🆃 emby模块 编辑参数以设置分流策略 lowertop shadowrocket-first"
   },
   {
     "name": "🆆🅸🅵🅸🆅🅾🅲 US Call",
@@ -361,7 +361,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 13,
+    "readmeIndex": 14,
     "_searchKeywords": "🆆🅸🅵🅸🆅🅾🅲 us call 参数编辑可以细化设置。适用于部分美国sim卡的wi-fi calling功能。使用本模块后打开飞行模式后再关闭飞行模式进行联网即可正常开启wi-fi calling lowertop shadowrocket-first"
   },
   {
@@ -383,7 +383,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 14,
+    "readmeIndex": 15,
     "_searchKeywords": "🆆🅸🅵🅸🆅🅾🅲 uk call 参数编辑可以细化设置。适用于部分英国sim卡的wi-fi calling功能 lowertop shadowrocket-first"
   },
   {
@@ -405,7 +405,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 15,
+    "readmeIndex": 16,
     "_searchKeywords": "🅸🅷🅴🅻🅿🅴🆁 苹果助手 苹果下载/更新服务器切换模块，编辑参数以修改 lowertop shadowrocket-first"
   },
   {
@@ -427,7 +427,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 16,
+    "readmeIndex": 17,
     "_searchKeywords": "🆅🅿🅽🆂🅺🅸🅿 优化vpn检测提示 通过调整部分域名的处理方式，改善部分应用出现 “检测到正在使用 vpn” 等类似提示的问题。详情请查看编辑参数内的说明 lowertop shadowrocket-first"
   },
   {
@@ -449,7 +449,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 17,
+    "readmeIndex": 18,
     "_searchKeywords": "skip proxy and real-ip lists 跳过部分应用的代理检测 mieqq mieqq"
   },
   {
@@ -471,7 +471,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 18,
+    "readmeIndex": 19,
     "_searchKeywords": "🅶🅸🆃🅷🅴🅻🅿 资源重定向 将 github raw 资源重定向至国内可用的镜像资源站，可一定程度上缓解节点问题导致的远程资源失效。编辑参数可自定义切换 cdn 节点 lowertop shadowrocket-first"
   },
   {
@@ -493,7 +493,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 19,
+    "readmeIndex": 20,
     "_searchKeywords": "🅶🅸🆃🅷🅴🅻🅿 私库助手 编辑参数以启用按 github 用户名自动注入 token，用于访问对应的私密仓库 lowertop shadowrocket-first"
   },
   {
@@ -515,7 +515,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 20,
+    "readmeIndex": 21,
     "_searchKeywords": "🅶🅸🆃🅷🅴🅻🅿 限制解除 解除 github 针对 zh-cn 的语言限制 lowertop shadowrocket-first"
   },
   {
@@ -537,7 +537,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 21,
+    "readmeIndex": 22,
     "_searchKeywords": "🅲🅴🆁🆃🅷🆄🅱 证书模块 启用解密后正确使用证书模块可以保证在切换配置时无需重复执行解密操作。需要以编辑参数的方式启用并填写完整 lowertop shadowrocket-first"
   },
   {
@@ -559,7 +559,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 22,
+    "readmeIndex": 23,
     "_searchKeywords": "🅼🅸🆃🅼🅾🅵🅵 排除解密模块 放置于模块列表最下方并以编辑参数的方式添加需要排除解密的主机名。本模块所有功能均包含在本仓【证书模块】内 lowertop shadowrocket-first"
   },
   {
@@ -581,7 +581,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 23,
+    "readmeIndex": 24,
     "_searchKeywords": "🅳🅴🆅🆃🅾🅾🅻 配置调试工具，以编辑参数的方式测试隐式参数及各项规则。新手用户不建议使用 lowertop shadowrocket-first"
   },
   {
@@ -603,7 +603,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 24,
+    "readmeIndex": 25,
     "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：ios 设置 → 千问 → 反馈与申诉。shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。 lowertop shadowrocket-first"
   },
   {
@@ -625,7 +625,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 26,
+    "readmeIndex": 27,
     "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
   },
   {
@@ -647,7 +647,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 28,
+    "readmeIndex": 29,
     "_searchKeywords": "spotify premium 会员配置、首页与播放页去广告，集成歌词补全和双语翻译 reukix ukix"
   },
   {
@@ -669,7 +669,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 29,
+    "readmeIndex": 30,
     "_searchKeywords": "youtubenoads youtube enhance & adsblock iab0x00 proxyrules"
   },
   {
@@ -691,7 +691,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 30,
+    "readmeIndex": 31,
     "_searchKeywords": "youtube (music) enhance 适用于 youtube & youtube music maasea sgmodule"
   },
   {
@@ -713,7 +713,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 35,
+    "readmeIndex": 36,
     "_searchKeywords": "哔哩哔哩增强 拜托，没有广告的哔哩哔哩真的超酷的 kokoryh sparkle"
   },
   {
@@ -735,7 +735,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 37,
+    "readmeIndex": 38,
     "_searchKeywords": "biliintlclean 国际版哔哩，移除热搜、搜索发现，精简我的页面 iab0x00 proxyrules"
   },
   {
@@ -757,7 +757,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 39,
+    "readmeIndex": 40,
     "_searchKeywords": "didiclean 移除滴滴开屏广告，精简首页、底栏和我的页面 iab0x00 proxyrules"
   },
   {
@@ -779,7 +779,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 41,
+    "readmeIndex": 42,
     "_searchKeywords": "rednote 小红书去广告、去图片视频水印 iab0x00 proxyrules"
   },
   {
@@ -801,7 +801,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 43,
+    "readmeIndex": 44,
     "_searchKeywords": "nscheckin nodeseek自动签到及均值统计 iab0x00 proxyrules"
   },
   {
@@ -823,7 +823,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 45,
+    "readmeIndex": 46,
     "_searchKeywords": "weibointl 移除开屏、瀑布流、趋势页、用户中心广告 iab0x00 proxyrules"
   },
   {
@@ -845,7 +845,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 50,
+    "readmeIndex": 51,
     "_searchKeywords": "贴吧去广告(>=ios15) 260106;开屏广告;推荐和吧内帖子列表的直播及广告;详情页直播/关联商品/广告;看图模式广告;首页和帖子详情页右下角悬浮广告;部分吧内的置顶/最新中间的广告/head图片广告/head直播 app2smile rules"
   },
   {
@@ -867,7 +867,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 53,
+    "readmeIndex": 54,
     "_searchKeywords": "reddit 去广告 过滤推广, 关 nsfw 提示, 自动开启翻译(jq 版) qingrex loonkisssurge"
   },
   {
@@ -889,7 +889,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 55,
+    "readmeIndex": 56,
     "_searchKeywords": "sdgun 社区去广告 去开屏, 轮播等 qingrex loonkisssurge"
   },
   {
@@ -911,7 +911,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 57,
+    "readmeIndex": 58,
     "_searchKeywords": "sdgun 社区 tablet 访问 替换 user-agent, 修改 js/css, 允许不安全的图片/视频资源, 视频链接 vlc 播放 qingrex loonkisssurge"
   },
   {
@@ -933,7 +933,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 58,
+    "readmeIndex": 59,
     "_searchKeywords": "京东比价 京东app历史价格（商品详情页面触发）折线图 githubdulong script"
   },
   {
@@ -955,7 +955,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 60,
+    "readmeIndex": 61,
     "_searchKeywords": "京东比价 京东app历史价格（商品详情页面触发）表格 githubdulong script"
   },
   {
@@ -977,8 +977,30 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 61,
+    "readmeIndex": 62,
     "_searchKeywords": "机场流量查询 定时查询机场订阅链接的流量使用情况和到期时间（支持多地址 & 参数编辑） huskydsb shadowrocket"
+  },
+  {
+    "name": "高德地图",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/PR/XiangwanGuan/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE.sgmodule",
+    "category": "module",
+    "description": "2026-10-10 15:27:29",
+    "author": {
+      "name": "XiangwanGuan",
+      "url": "https://github.com/XiangwanGuan",
+      "username": "XiangwanGuan"
+    },
+    "authorAvatar": "https://github.com/XiangwanGuan.png?size=64",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/高德地图.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FPR%2FXiangwanGuan%2F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE.sgmodule",
+    "isDubious": false,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 64,
+    "_searchKeywords": "高德地图 2026-10-10 15:27:29 xiangwanguan shadowrocket-first"
   },
   {
     "name": "一汽大众",
@@ -999,7 +1021,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 65,
+    "readmeIndex": 66,
     "_searchKeywords": "一汽大众 2026-07-18 11:35:27 xiangwanguan shadowrocket-first"
   },
   {
@@ -1021,7 +1043,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 67,
+    "readmeIndex": 68,
     "_searchKeywords": "彩云天气 2026-10-10 09:37:55 xiangwanguan shadowrocket-first"
   },
   {
@@ -1043,7 +1065,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 69,
+    "readmeIndex": 70,
     "_searchKeywords": "小红书 2026-11-22 12:48:58 xiangwanguan shadowrocket-first"
   },
   {
@@ -1065,7 +1087,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 71,
+    "readmeIndex": 72,
     "_searchKeywords": "米家去广告 移除米家开屏、我的页面轮播推广及底栏活动图标 reukix ukix"
   },
   {
@@ -1087,7 +1109,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 73,
+    "readmeIndex": 74,
     "_searchKeywords": "闲鱼去广告 移除闲鱼广告 reukix ukix"
   },
   {
@@ -1109,7 +1131,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 75,
+    "readmeIndex": 76,
     "_searchKeywords": "京东去广告 兼容 url 参数与 post 路由、明文和 base64 响应，过滤开屏配置和推广楼层；正常业务响应原样放行。 reukix ukix"
   },
   {
@@ -1131,7 +1153,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 77,
+    "readmeIndex": 78,
     "_searchKeywords": "拼多多去广告 移除开屏广告。 reukix ukix"
   },
   {
@@ -1153,7 +1175,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 79,
+    "readmeIndex": 80,
     "_searchKeywords": "淘宝去广告 过滤淘宝开屏广告 reukix ukix"
   },
   {
@@ -1175,7 +1197,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 81,
+    "readmeIndex": 82,
     "_searchKeywords": "美团去广告 美团去广告, 告别烦人的垃圾广告 reukix ukix"
   },
   {
@@ -1197,7 +1219,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 83,
+    "readmeIndex": 84,
     "_searchKeywords": "小红书去广告 过滤信息流推广，移除图片及视频水印 reukix ukix"
   },
   {
@@ -1265,28 +1287,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "17173（网络游戏门户网站） 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "178游戏网",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part1/178Game.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/178Game.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart1%2F178Game.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "178游戏网 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "18183游戏网",
@@ -1397,28 +1397,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "2345网址导航 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "360",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part3/360.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/360.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart3%2F360.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "360 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "360儿童卫士",
@@ -1839,28 +1817,6 @@
     "_searchKeywords": "爱奇艺 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "爱企查",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/AiQiCha.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AiQiCha.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartA%2FAiQiCha.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "爱企查 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "爱牵挂care",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/AiQianGua.srmodule",
     "category": "module",
@@ -1971,28 +1927,6 @@
     "_searchKeywords": "安徽掌上10000 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "安吉星",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/OnStar.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/OnStar.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartA%2FOnStar.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "安吉星 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "澳觅",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/AoMi.srmodule",
     "category": "module",
@@ -2057,28 +1991,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "百度 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "百度地图",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partB/BaiduMaps.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BaiduMaps.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartB%2FBaiduMaps.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "百度地图 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "百度翻译",
@@ -2981,28 +2893,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "车来了 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "创客贴设计",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/ChuangKeTieDesign.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChuangKeTieDesign.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2FChuangKeTieDesign.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "创客贴设计 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "创维",
@@ -4083,28 +3973,6 @@
     "_searchKeywords": "分期乐 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "粉笔",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partF/FenBi.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/FenBi.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartF%2FFenBi.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "粉笔 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "丰巢",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partF/FengChao.srmodule",
     "category": "module",
@@ -4697,28 +4565,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "广告拦截&净化合集 (支持约730款app/小程序)针对部分app和小程序广告进行拦截，某些app要清除缓存或者重新安装拦截广告才会生效！规则明细可以查看本插件的注释 fmz200 wool_scripts"
-  },
-  {
-    "name": "广告联盟",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partG/AffiliateMarketing.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AffiliateMarketing.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartG%2FAffiliateMarketing.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "广告联盟 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "广汽本田",
@@ -5865,28 +5711,6 @@
     "_searchKeywords": "吉林银行 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "极简汇率",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JiJianHuiLv.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/JiJianHuiLv.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartJ%2FJiJianHuiLv.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "极简汇率 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "加油广东",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JiaYouGuangDong.srmodule",
     "category": "module",
@@ -6063,28 +5887,6 @@
     "_searchKeywords": "界面新闻 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "今日水印相机",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JinRiShuiYinCamera.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/JinRiShuiYinCamera.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartJ%2FJinRiShuiYinCamera.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "今日水印相机 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "今日头条",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JinRongToutiao.srmodule",
     "category": "module",
@@ -6237,28 +6039,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "京东 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "京东读书",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JDReading.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/JDReading.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartJ%2FJDReading.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "京东读书 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "京东健康",
@@ -7031,28 +6811,6 @@
     "_searchKeywords": "乐堡潮玩馆小程序 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "乐播投屏",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partL/LeBoScreenCast.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/LeBoScreenCast.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartL%2FLeBoScreenCast.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "乐播投屏 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "乐橙",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partL/LeCheng.srmodule",
     "category": "module",
@@ -7515,28 +7273,6 @@
     "_searchKeywords": "脉脉 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "漫画人",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/ManHuaRen.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ManHuaRen.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FManHuaRen.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "漫画人 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "芒果TV",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MangoTV.srmodule",
     "category": "module",
@@ -7777,50 +7513,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "美团充电宝小程序 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "美团众包",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MeituanZhongBao.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MeituanZhongBao.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FMeituanZhongBao.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "美团众包 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "美味不用等",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MeiWeiBuYongDeng.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MeiWeiBuYongDeng.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FMeiWeiBuYongDeng.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "美味不用等 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "美颜相机",
@@ -8351,28 +8043,6 @@
     "_searchKeywords": "拼多多 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "平安好车主",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partP/PingAnHaoCheZhu.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingAnHaoCheZhu.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartP%2FPingAnHaoCheZhu.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "平安好车主 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "平安口袋银行",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partP/PingAnPocketBank.srmodule",
     "category": "module",
@@ -8459,28 +8129,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "朴朴超市 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "浦大喜奔",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partP/PuDaXiBen.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PuDaXiBen.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartP%2FPuDaXiBen.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "浦大喜奔 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "浦发银行",
@@ -9031,28 +8679,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "日日煮 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "日淘任意门",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partR/RiTaoRenYiMen.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/RiTaoRenYiMen.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartR%2FRiTaoRenYiMen.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "日淘任意门 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "瑞幸咖啡",
@@ -10683,28 +10309,6 @@
     "_searchKeywords": "推栏 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "歪麦霸王餐",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partW/WaiMaiBaWangCan.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/WaiMaiBaWangCan.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartW%2FWaiMaiBaWangCan.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "歪麦霸王餐 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "豌豆荚",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partW/Wandoujia.srmodule",
     "category": "module",
@@ -11629,28 +11233,6 @@
     "_searchKeywords": "小合拓展 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "小红书",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Xiaohongshu.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FXiaohongshu.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "小红书 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "小桔科技",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/XiaoJuTechnology.srmodule",
     "category": "module",
@@ -12353,28 +11935,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "星火英语 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "星途 starway",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Starway.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Starway.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FStarway.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "星途 starway 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "兴业银行",
@@ -15039,28 +14599,6 @@
     "_searchKeywords": "adobe flash china special edition 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "Akamai",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/Akamai.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Akamai.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartA%2FAkamai.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "akamai 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "Amazon",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/Amazon.srmodule",
     "category": "module",
@@ -15303,8 +14841,8 @@
     "_searchKeywords": "camera360 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "CNN",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/CNN.srmodule",
+    "name": "clicli",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/clicli.srmodule",
     "category": "module",
     "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
     "author": {
@@ -15313,38 +14851,16 @@
       "username": "fmz200"
     },
     "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CNN.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/clicli.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2FCNN.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2Fclicli.srmodule",
     "isDubious": false,
     "fromMyRepo": false,
     "fromFMZ": true,
     "fromZirawell": false,
     "readmeIndex": 99999,
-    "_searchKeywords": "cnn 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "crunchyroll",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/Crunchyroll.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Crunchyroll.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2FCrunchyroll.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "crunchyroll 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
+    "_searchKeywords": "clicli 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "CSDN",
@@ -15719,28 +15235,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "line 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "LING Club-原菱菱邦",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partL/LINGClub.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/LINGClub.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartL%2FLINGClub.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "ling club-原菱菱邦 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "LinkedIn",
@@ -16379,28 +15873,6 @@
     "fromZirawell": false,
     "readmeIndex": 99999,
     "_searchKeywords": "qq浏览器 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
-    "name": "QQ钱包",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partQ/QQWallet.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/QQWallet.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartQ%2FQQWallet.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "qq钱包 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
     "name": "QQ音乐",
@@ -18911,6 +18383,28 @@
     "_searchKeywords": "大智慧 - dzh 大智慧-股票、炒股平台 zirawell r-store"
   },
   {
+    "name": "大众点评 - DIANPING",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/D/%E5%A4%A7%E4%BC%97%E7%82%B9%E8%AF%84/dianping.sgmodule",
+    "category": "module",
+    "description": "大众点评-美食旅游攻略逛吃必备",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/dianping.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FD%2F%25E5%25A4%25A7%25E4%25BC%2597%25E7%2582%25B9%25E8%25AF%2584%2Fdianping.sgmodule",
+    "isDubious": false,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "大众点评 - dianping 大众点评-美食旅游攻略逛吃必备 zirawell r-store"
+  },
+  {
     "name": "当当云阅读 - DANGDANG",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/D/%E5%BD%93%E5%BD%93%E4%BA%91%E9%98%85%E8%AF%BB/dangdang.sgmodule",
     "category": "module",
@@ -20581,28 +20075,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "华尔街见闻 - wallstreetcn 华尔街见闻 zirawell r-store"
-  },
-  {
-    "name": "华图在线 - HUATU",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/H/%E5%8D%8E%E5%9B%BE%E5%9C%A8%E7%BA%BF/huatu.sgmodule",
-    "category": "module",
-    "description": "华图在线-公务员事业单位考试备考宝典",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/huatu.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FH%2F%25E5%258D%258E%25E5%259B%25BE%25E5%259C%25A8%25E7%25BA%25BF%2Fhuatu.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "华图在线 - huatu 华图在线-公务员事业单位考试备考宝典 zirawell r-store"
   },
   {
     "name": "华鑫星途 - HXZQ",
@@ -24741,28 +24213,6 @@
     "_searchKeywords": "天猫精灵 - tmjl 天猫精灵 zirawell r-store"
   },
   {
-    "name": "天猫养车 - TMYC",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/T/%E5%A4%A9%E7%8C%AB%E5%85%BB%E8%BD%A6/tmyc.sgmodule",
-    "category": "module",
-    "description": "天猫养车 - 一站式汽车养护连锁品牌",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/tmyc.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FT%2F%25E5%25A4%25A9%25E7%258C%25AB%25E5%2585%25BB%25E8%25BD%25A6%2Ftmyc.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "天猫养车 - tmyc 天猫养车 - 一站式汽车养护连锁品牌 zirawell r-store"
-  },
-  {
     "name": "天气通 - TQT",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/T/%E5%A4%A9%E6%B0%94%E9%80%9A/tqt.sgmodule",
     "category": "module",
@@ -26203,7 +25653,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/Git/R-Store/Res/Icon/App/xiaoyuzhoufm.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/XiaoYuZhou.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E5%25AE%2587%25E5%25AE%2599%2Fxiaoyuzhoufm.sgmodule",
@@ -26851,28 +26301,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "医考帮 - yikaobang 医考帮-执业医师考研规培主治三基卫生招聘 zirawell r-store"
-  },
-  {
-    "name": "艺龙旅行 - ELONG",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Y/%E8%89%BA%E9%BE%99%E6%97%85%E8%A1%8C/elong.sgmodule",
-    "category": "module",
-    "description": "艺龙旅行-省钱订酒店机票火车票",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/elong.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FY%2F%25E8%2589%25BA%25E9%25BE%2599%25E6%2597%2585%25E8%25A1%258C%2Felong.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "艺龙旅行 - elong 艺龙旅行-省钱订酒店机票火车票 zirawell r-store"
   },
   {
     "name": "易车 - YICHE",
@@ -27667,28 +27095,6 @@
     "_searchKeywords": "支付宝 - alipay 支付宝-便捷生活，一点就好 zirawell r-store"
   },
   {
-    "name": "支付宝小程序-广告拦截合集",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/All/alipayAdBlock.sgmodule",
-    "category": "module",
-    "description": "某些规则要清除缓存或者重新安装APP，拦截广告才会生效！",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/Filter/AdBlock.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FAll%2FalipayAdBlock.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 4,
-    "_searchKeywords": "支付宝小程序-广告拦截合集 某些规则要清除缓存或者重新安装app，拦截广告才会生效！ zirawell r-store"
-  },
-  {
     "name": "知乎 - ZHIHU",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E7%9F%A5%E4%B9%8E/zhihu.sgmodule",
     "category": "module",
@@ -27775,28 +27181,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "中关村在线 - zol 中关村在线-1.2亿数码家电汽车用户真实口碑 zirawell r-store"
-  },
-  {
-    "name": "中国大学MOOC - MOOC",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC/mooc.sgmodule",
-    "category": "module",
-    "description": "中国大学MOOC（慕课）",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mooc.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E4%25B8%25AD%25E5%259B%25BD%25E5%25A4%25A7%25E5%25AD%25A6MOOC%2Fmooc.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "中国大学mooc - mooc 中国大学mooc（慕课） zirawell r-store"
   },
   {
     "name": "中国电信 - 189",
@@ -30967,28 +30351,6 @@
     "_searchKeywords": "pikapika pikapika - pikapika 屏蔽更新弹窗 zirawell r-store"
   },
   {
-    "name": "pikpak - PIKPAK",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/P/pikpak/pikpak.sgmodule",
-    "category": "module",
-    "description": "PikPak - 秒存私密云盘，极速同步与下载",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/pikpak.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FP%2Fpikpak%2Fpikpak.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "pikpak - pikpak pikpak - 秒存私密云盘，极速同步与下载 zirawell r-store"
-  },
-  {
     "name": "pixiv - PIXIV",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/P/pixiv/pixiv.sgmodule",
     "category": "module",
@@ -31207,28 +30569,6 @@
     "fromZirawell": true,
     "readmeIndex": 99999,
     "_searchKeywords": "rrtv 人人视频 - rrtv zirawell r-store"
-  },
-  {
-    "name": "sd",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/S/%E6%90%9C%E7%94%B5%E5%85%85%E7%94%B5/sd.sgmodule",
-    "category": "module",
-    "description": "搜电充电 - SD",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FS%2F%25E6%2590%259C%25E7%2594%25B5%25E5%2585%2585%25E7%2594%25B5%2Fsd.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "sd 搜电充电 - sd zirawell r-store"
   },
   {
     "name": "SearchEngine",
@@ -32419,28 +31759,6 @@
     "_searchKeywords": "ydd 一点点 - ydd zirawell r-store"
   },
   {
-    "name": "yisouti",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/K/%E8%80%83%E8%AF%95%E5%AE%9D/yisouti.sgmodule",
-    "category": "module",
-    "description": "考试宝 - YISOUTI",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FK%2F%25E8%2580%2583%25E8%25AF%2595%25E5%25AE%259D%2Fyisouti.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "yisouti 考试宝 - yisouti zirawell r-store"
-  },
-  {
     "name": "ykc",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/Y/%E4%BA%91%E5%BF%AB%E5%85%85/ykc.sgmodule",
     "category": "module",
@@ -32705,6 +32023,732 @@
     "_searchKeywords": "zuche 神州租车 - zuche zirawell r-store"
   },
   {
+    "name": "178Game",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part1/178Game.srmodule",
+    "category": "module",
+    "description": "178Game 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/178Game.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart1%2F178Game.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "178game 178game 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "360",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/part3/360.srmodule",
+    "category": "module",
+    "description": "360 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/360.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2Fpart3%2F360.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "360 360 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "AffiliateMarketing",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partG/AffiliateMarketing.srmodule",
+    "category": "module",
+    "description": "AffiliateMarketing 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AffiliateMarketing.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartG%2FAffiliateMarketing.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "affiliatemarketing affiliatemarketing 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "AiQiCha",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/AiQiCha.srmodule",
+    "category": "module",
+    "description": "AiQiCha 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/AiQiCha.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartA%2FAiQiCha.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "aiqicha aiqicha 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "Akamai",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/Akamai.srmodule",
+    "category": "module",
+    "description": "Akamai 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Akamai.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartA%2FAkamai.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "akamai akamai 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "alipayAdBlock",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/All/alipayAdBlock.sgmodule",
+    "category": "module",
+    "description": "alipayAdBlock 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Alibaba.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FAll%2FalipayAdBlock.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 4,
+    "_searchKeywords": "alipayadblock alipayadblock 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "BaiduMaps",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partB/BaiduMaps.srmodule",
+    "category": "module",
+    "description": "BaiduMaps 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/BaiduMaps.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartB%2FBaiduMaps.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "baidumaps baidumaps 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "ChuangKeTieDesign",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/ChuangKeTieDesign.srmodule",
+    "category": "module",
+    "description": "ChuangKeTieDesign 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ChuangKeTieDesign.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2FChuangKeTieDesign.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "chuangketiedesign chuangketiedesign 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "CNN",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/CNN.srmodule",
+    "category": "module",
+    "description": "CNN 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/CNN.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2FCNN.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "cnn cnn 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "Crunchyroll",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/Crunchyroll.srmodule",
+    "category": "module",
+    "description": "Crunchyroll 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Crunchyroll.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2FCrunchyroll.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "crunchyroll crunchyroll 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "elong",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Y/%E8%89%BA%E9%BE%99%E6%97%85%E8%A1%8C/elong.sgmodule",
+    "category": "module",
+    "description": "elong 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Elong.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FY%2F%25E8%2589%25BA%25E9%25BE%2599%25E6%2597%2585%25E8%25A1%258C%2Felong.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "elong elong 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "FenBi",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partF/FenBi.srmodule",
+    "category": "module",
+    "description": "FenBi 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/FenBi.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartF%2FFenBi.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "fenbi fenbi 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "huatu",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/H/%E5%8D%8E%E5%9B%BE%E5%9C%A8%E7%BA%BF/huatu.sgmodule",
+    "category": "module",
+    "description": "huatu 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/huatu.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FH%2F%25E5%258D%258E%25E5%259B%25BE%25E5%259C%25A8%25E7%25BA%25BF%2Fhuatu.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "huatu huatu 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "JDReading",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JDReading.srmodule",
+    "category": "module",
+    "description": "JDReading 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/JDReading.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartJ%2FJDReading.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "jdreading jdreading 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "JiJianHuiLv",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JiJianHuiLv.srmodule",
+    "category": "module",
+    "description": "JiJianHuiLv 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/JiJianHuiLv.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartJ%2FJiJianHuiLv.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "jijianhuilv jijianhuilv 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "JinRiShuiYinCamera",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partJ/JinRiShuiYinCamera.srmodule",
+    "category": "module",
+    "description": "JinRiShuiYinCamera 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/JinRiShuiYinCamera.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartJ%2FJinRiShuiYinCamera.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "jinrishuiyincamera jinrishuiyincamera 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "LeBoScreenCast",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partL/LeBoScreenCast.srmodule",
+    "category": "module",
+    "description": "LeBoScreenCast 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/LeBoScreenCast.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartL%2FLeBoScreenCast.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "leboscreencast leboscreencast 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "LINGClub",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partL/LINGClub.srmodule",
+    "category": "module",
+    "description": "LINGClub 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/LINGClub.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartL%2FLINGClub.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "lingclub lingclub 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "ManHuaRen",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/ManHuaRen.srmodule",
+    "category": "module",
+    "description": "ManHuaRen 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/ManHuaRen.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FManHuaRen.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "manhuaren manhuaren 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "MeituanZhongBao",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MeituanZhongBao.srmodule",
+    "category": "module",
+    "description": "MeituanZhongBao 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MeituanZhongBao.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FMeituanZhongBao.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "meituanzhongbao meituanzhongbao 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "MeiWeiBuYongDeng",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partM/MeiWeiBuYongDeng.srmodule",
+    "category": "module",
+    "description": "MeiWeiBuYongDeng 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/MeiWeiBuYongDeng.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartM%2FMeiWeiBuYongDeng.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "meiweibuyongdeng meiweibuyongdeng 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "mooc",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/Z/%E4%B8%AD%E5%9B%BD%E5%A4%A7%E5%AD%A6MOOC/mooc.sgmodule",
+    "category": "module",
+    "description": "mooc 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/mooc.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FZ%2F%25E4%25B8%25AD%25E5%259B%25BD%25E5%25A4%25A7%25E5%25AD%25A6MOOC%2Fmooc.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "mooc mooc 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "OnStar",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partA/OnStar.srmodule",
+    "category": "module",
+    "description": "OnStar 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/OnStar.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartA%2FOnStar.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "onstar onstar 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "pikpak",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/P/pikpak/pikpak.sgmodule",
+    "category": "module",
+    "description": "pikpak 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PikPak.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FP%2Fpikpak%2Fpikpak.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "pikpak pikpak 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "PingAnHaoCheZhu",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partP/PingAnHaoCheZhu.srmodule",
+    "category": "module",
+    "description": "PingAnHaoCheZhu 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PingAnHaoCheZhu.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartP%2FPingAnHaoCheZhu.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "pinganhaochezhu pinganhaochezhu 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "PuDaXiBen",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partP/PuDaXiBen.srmodule",
+    "category": "module",
+    "description": "PuDaXiBen 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/PuDaXiBen.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartP%2FPuDaXiBen.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "pudaxiben pudaxiben 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "QQWallet",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partQ/QQWallet.srmodule",
+    "category": "module",
+    "description": "QQWallet 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/QQWallet.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartQ%2FQQWallet.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "qqwallet qqwallet 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "RiTaoRenYiMen",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partR/RiTaoRenYiMen.srmodule",
+    "category": "module",
+    "description": "RiTaoRenYiMen 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/RiTaoRenYiMen.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartR%2FRiTaoRenYiMen.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "ritaorenyimen ritaorenyimen 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "sd",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/S/%E6%90%9C%E7%94%B5%E5%85%85%E7%94%B5/sd.sgmodule",
+    "category": "module",
+    "description": "sd 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FS%2F%25E6%2590%259C%25E7%2594%25B5%25E5%2585%2585%25E7%2594%25B5%2Fsd.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "sd sd 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "Starway",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Starway.srmodule",
+    "category": "module",
+    "description": "Starway 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Starway.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FStarway.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "starway starway 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "tmyc",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/T/%E5%A4%A9%E7%8C%AB%E5%85%BB%E8%BD%A6/tmyc.sgmodule",
+    "category": "module",
+    "description": "tmyc 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/tmyc.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FT%2F%25E5%25A4%25A9%25E7%258C%25AB%25E5%2585%25BB%25E8%25BD%25A6%2Ftmyc.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "tmyc tmyc 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+  },
+  {
+    "name": "WaiMaiBaWangCan",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partW/WaiMaiBaWangCan.srmodule",
+    "category": "module",
+    "description": "WaiMaiBaWangCan 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/WaiMaiBaWangCan.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartW%2FWaiMaiBaWangCan.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "waimaibawangcan waimaibawangcan 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "WiFiCallingHK",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/WiFiCallingHK.sgmodule",
+    "category": "module",
+    "description": "WiFiCallingHK 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "LOWERTOP",
+      "url": "https://github.com/LOWERTOP",
+      "username": "LOWERTOP"
+    },
+    "authorAvatar": "https://github.com/LOWERTOP.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/Googlevoice.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FWiFiCallingHK.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 13,
+    "_searchKeywords": "wificallinghk wificallinghk 模块信息获取失败，请自行判断该模块的作用和有效性。 lowertop shadowrocket-first"
+  },
+  {
     "name": "XWebAds",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/XWebAds.module",
     "category": "module",
@@ -32723,7 +32767,7 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 33,
+    "readmeIndex": 34,
     "_searchKeywords": "xwebads xwebads 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
@@ -32745,74 +32789,52 @@
     "fromMyRepo": true,
     "fromFMZ": false,
     "fromZirawell": false,
-    "readmeIndex": 47,
+    "readmeIndex": 48,
     "_searchKeywords": "weibo weibo 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
-    "name": "高德地图",
-    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/PR/XiangwanGuan/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE.sgmodule",
+    "name": "Xiaohongshu",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partX/Xiaohongshu.srmodule",
     "category": "module",
-    "description": "高德地图 模块信息获取失败，请自行判断该模块的作用和有效性。",
-    "author": {
-      "name": "XiangwanGuan",
-      "url": "https://github.com/XiangwanGuan",
-      "username": "XiangwanGuan"
-    },
-    "authorAvatar": "https://github.com/XiangwanGuan.png?size=64",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/高德地图.png",
-    "sourceName": "Shadowrocket-First",
-    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FPR%2FXiangwanGuan%2F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE.sgmodule",
-    "isDubious": true,
-    "fromMyRepo": true,
-    "fromFMZ": false,
-    "fromZirawell": false,
-    "readmeIndex": 63,
-    "_searchKeywords": "高德地图 高德地图 模块信息获取失败，请自行判断该模块的作用和有效性。 xiangwanguan shadowrocket-first"
-  },
-  {
-    "name": "clicli",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/clicli.srmodule",
-    "category": "module",
-    "description": "clicli 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "description": "Xiaohongshu 模块信息获取失败，请自行判断该模块的作用和有效性。",
     "author": {
       "name": "fmz200",
       "url": "https://github.com/fmz200",
       "username": "fmz200"
     },
     "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/clicli.png",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/xiaohongshu.png",
     "sourceName": "wool_scripts",
     "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2Fclicli.srmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartX%2FXiaohongshu.srmodule",
     "isDubious": true,
     "fromMyRepo": false,
     "fromFMZ": true,
     "fromZirawell": false,
     "readmeIndex": 99999,
-    "_searchKeywords": "clicli clicli 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+    "_searchKeywords": "xiaohongshu xiaohongshu 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
   },
   {
-    "name": "dianping",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/D/%E5%A4%A7%E4%BC%97%E7%82%B9%E8%AF%84/dianping.sgmodule",
+    "name": "yisouti",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/Applet/Wechat/K/%E8%80%83%E8%AF%95%E5%AE%9D/yisouti.sgmodule",
     "category": "module",
-    "description": "dianping 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "description": "yisouti 模块信息获取失败，请自行判断该模块的作用和有效性。",
     "author": {
       "name": "zirawell",
       "url": "https://github.com/zirawell",
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DianPing.png",
+    "icon": "",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FD%2F%25E5%25A4%25A7%25E4%25BC%2597%25E7%2582%25B9%25E8%25AF%2584%2Fdianping.sgmodule",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FK%2F%25E8%2580%2583%25E8%25AF%2595%25E5%25AE%259D%2Fyisouti.sgmodule",
     "isDubious": true,
     "fromMyRepo": false,
     "fromFMZ": false,
     "fromZirawell": true,
     "readmeIndex": 99999,
-    "_searchKeywords": "dianping dianping 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
+    "_searchKeywords": "yisouti yisouti 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
   },
   {
     "name": "Epic 清晨  亮底色",
