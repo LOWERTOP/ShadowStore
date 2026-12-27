@@ -837,7 +837,7 @@
       "username": "app2smile"
     },
     "authorAvatar": "https://github.com/app2smile.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/tieba.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Tieba.png",
     "sourceName": "rules",
     "sourceURL": "https://github.com/app2smile/rules",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fapp2smile%2Frules%2Fmaster%2Fmodule%2Ftieba.sgmodule",
@@ -979,28 +979,6 @@
     "fromZirawell": false,
     "readmeIndex": 61,
     "_searchKeywords": "机场流量查询 定时查询机场订阅链接的流量使用情况和到期时间（支持多地址 & 参数编辑） huskydsb shadowrocket"
-  },
-  {
-    "name": "高德地图",
-    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/PR/XiangwanGuan/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE.sgmodule",
-    "category": "module",
-    "description": "2026-10-10 15:27:29",
-    "author": {
-      "name": "XiangwanGuan",
-      "url": "https://github.com/XiangwanGuan",
-      "username": "XiangwanGuan"
-    },
-    "authorAvatar": "https://github.com/XiangwanGuan.png?size=64",
-    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/高德地图.png",
-    "sourceName": "Shadowrocket-First",
-    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FPR%2FXiangwanGuan%2F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": true,
-    "fromFMZ": false,
-    "fromZirawell": false,
-    "readmeIndex": 63,
-    "_searchKeywords": "高德地图 2026-10-10 15:27:29 xiangwanguan shadowrocket-first"
   },
   {
     "name": "一汽大众",
@@ -15325,28 +15303,6 @@
     "_searchKeywords": "camera360 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
   },
   {
-    "name": "clicli",
-    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/clicli.srmodule",
-    "category": "module",
-    "description": "某些APP要清除缓存或者重新安装拦截广告才会生效！",
-    "author": {
-      "name": "fmz200",
-      "url": "https://github.com/fmz200",
-      "username": "fmz200"
-    },
-    "authorAvatar": "https://github.com/fmz200.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/clicli.png",
-    "sourceName": "wool_scripts",
-    "sourceURL": "https://github.com/fmz200/wool_scripts",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2Fclicli.srmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": true,
-    "fromZirawell": false,
-    "readmeIndex": 99999,
-    "_searchKeywords": "clicli 某些app要清除缓存或者重新安装拦截广告才会生效！ fmz200 wool_scripts"
-  },
-  {
     "name": "CNN",
     "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/CNN.srmodule",
     "category": "module",
@@ -18955,28 +18911,6 @@
     "_searchKeywords": "大智慧 - dzh 大智慧-股票、炒股平台 zirawell r-store"
   },
   {
-    "name": "大众点评 - DIANPING",
-    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/D/%E5%A4%A7%E4%BC%97%E7%82%B9%E8%AF%84/dianping.sgmodule",
-    "category": "module",
-    "description": "大众点评-美食旅游攻略逛吃必备",
-    "author": {
-      "name": "zirawell",
-      "url": "https://github.com/zirawell",
-      "username": "zirawell"
-    },
-    "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/dianping.png",
-    "sourceName": "R-Store",
-    "sourceURL": "https://github.com/zirawell/R-Store",
-    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FD%2F%25E5%25A4%25A7%25E4%25BC%2597%25E7%2582%25B9%25E8%25AF%2584%2Fdianping.sgmodule",
-    "isDubious": false,
-    "fromMyRepo": false,
-    "fromFMZ": false,
-    "fromZirawell": true,
-    "readmeIndex": 99999,
-    "_searchKeywords": "大众点评 - dianping 大众点评-美食旅游攻略逛吃必备 zirawell r-store"
-  },
-  {
     "name": "当当云阅读 - DANGDANG",
     "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/D/%E5%BD%93%E5%BD%93%E4%BA%91%E9%98%85%E8%AF%BB/dangdang.sgmodule",
     "category": "module",
@@ -22067,7 +22001,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/1314zhilv.jpg",
+    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/1314zhilv.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FL%2F%25E6%2597%2585%25E9%2580%2594%25E9%259A%258F%25E8%25BA%25AB%25E5%2590%25AC%2F1314zhilv.sgmodule",
@@ -26269,7 +26203,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/XiaoYuZhou.png",
+    "icon": "https://raw.githubusercontent.com/zirawell/Git/R-Store/Res/Icon/App/xiaoyuzhoufm.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FX%2F%25E5%25B0%258F%25E5%25AE%2587%25E5%25AE%2599%2Fxiaoyuzhoufm.sgmodule",
@@ -28491,7 +28425,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/amap.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Amap.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FAlipay%2FG%2F%25E9%25AB%2598%25E5%25BE%25B7%25E6%2589%2593%25E8%25BD%25A6%2Famap.sgmodule",
@@ -32121,7 +32055,7 @@
       "username": "zirawell"
     },
     "authorAvatar": "https://github.com/zirawell.png?size=64",
-    "icon": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Icon/App/walmart.png",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/Walmart.png",
     "sourceName": "R-Store",
     "sourceURL": "https://github.com/zirawell/R-Store",
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApplet%2FWechat%2FW%2F%25E6%25B2%2583%25E5%25B0%2594%25E7%258E%259B%2Fwalmart.sgmodule",
@@ -32813,6 +32747,72 @@
     "fromZirawell": false,
     "readmeIndex": 47,
     "_searchKeywords": "weibo weibo 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "高德地图",
+    "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/PR/XiangwanGuan/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE.sgmodule",
+    "category": "module",
+    "description": "高德地图 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "XiangwanGuan",
+      "url": "https://github.com/XiangwanGuan",
+      "username": "XiangwanGuan"
+    },
+    "authorAvatar": "https://github.com/XiangwanGuan.png?size=64",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/高德地图.png",
+    "sourceName": "Shadowrocket-First",
+    "sourceURL": "https://github.com/LOWERTOP/Shadowrocket-First",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FPR%2FXiangwanGuan%2F%25E9%25AB%2598%25E5%25BE%25B7%25E5%259C%25B0%25E5%259B%25BE.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": true,
+    "fromFMZ": false,
+    "fromZirawell": false,
+    "readmeIndex": 63,
+    "_searchKeywords": "高德地图 高德地图 模块信息获取失败，请自行判断该模块的作用和有效性。 xiangwanguan shadowrocket-first"
+  },
+  {
+    "name": "clicli",
+    "rawURL": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Shadowrocket/module/split/partC/clicli.srmodule",
+    "category": "module",
+    "description": "clicli 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "fmz200",
+      "url": "https://github.com/fmz200",
+      "username": "fmz200"
+    },
+    "authorAvatar": "https://github.com/fmz200.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/clicli.png",
+    "sourceName": "wool_scripts",
+    "sourceURL": "https://github.com/fmz200/wool_scripts",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Ffmz200%2Fwool_scripts%2Fmain%2FShadowrocket%2Fmodule%2Fsplit%2FpartC%2Fclicli.srmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": true,
+    "fromZirawell": false,
+    "readmeIndex": 99999,
+    "_searchKeywords": "clicli clicli 模块信息获取失败，请自行判断该模块的作用和有效性。 fmz200 wool_scripts"
+  },
+  {
+    "name": "dianping",
+    "rawURL": "https://raw.githubusercontent.com/zirawell/R-Store/main/Rule/Surge/Adblock/App/D/%E5%A4%A7%E4%BC%97%E7%82%B9%E8%AF%84/dianping.sgmodule",
+    "category": "module",
+    "description": "dianping 模块信息获取失败，请自行判断该模块的作用和有效性。",
+    "author": {
+      "name": "zirawell",
+      "url": "https://github.com/zirawell",
+      "username": "zirawell"
+    },
+    "authorAvatar": "https://github.com/zirawell.png?size=64",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DianPing.png",
+    "sourceName": "R-Store",
+    "sourceURL": "https://github.com/zirawell/R-Store",
+    "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fzirawell%2FR-Store%2Fmain%2FRule%2FSurge%2FAdblock%2FApp%2FD%2F%25E5%25A4%25A7%25E4%25BC%2597%25E7%2582%25B9%25E8%25AF%2584%2Fdianping.sgmodule",
+    "isDubious": true,
+    "fromMyRepo": false,
+    "fromFMZ": false,
+    "fromZirawell": true,
+    "readmeIndex": 99999,
+    "_searchKeywords": "dianping dianping 模块信息获取失败，请自行判断该模块的作用和有效性。 zirawell r-store"
   },
   {
     "name": "Epic 清晨  亮底色",
