@@ -148,7 +148,7 @@
     "name": "🆂🅸🆁🅸🅻🅻🅼 Siri 大模型",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/SiriLLM.module",
     "category": "module",
-    "description": "把 Siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：iOS 设置 → 千问 → 反馈与申诉。Shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。",
+    "description": "把 Siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：iOS 设置 → 千问 → 反馈与申诉。Shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。本模块要求系统版本低于 iOS 27.3.1 / 18.7.13 / 17.7.12。Based on SirilLM/siri-llm 1.7.0",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -164,7 +164,7 @@
     "fromFMZ": false,
     "fromZirawell": false,
     "readmeIndex": 4,
-    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：ios 设置 → 千问 → 反馈与申诉。shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。 lowertop shadowrocket-first"
+    "_searchKeywords": "🆂🅸🆁🅸🅻🅻🅼 siri 大模型 把 siri 的通用问答、画图、写作与视觉智能修改成自定义大模型。须在编辑参数内填写相关内容，或在设置面板里调整：ios 设置 → 千问 → 反馈与申诉。shadowrocket 需要 2.2.94 (3543) 及以上版本才能获得完整支持，低于此版本则仅支持在编辑参数中调整主要参数，其他参数的设置需要在设置面板中调整。本模块要求系统版本低于 ios 27.3.1 / 18.7.13 / 17.7.12。based on sirillm/siri-llm 1.7.0 lowertop shadowrocket-first"
   },
   {
     "name": "🅷🅾🅽🅶🅶🆄🅾 红果果皮箱",
