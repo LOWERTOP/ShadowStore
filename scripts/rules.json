@@ -14070,6 +14070,20 @@
     ]
   },
   {
+    "id": "MediascopeRu",
+    "title": "MediascopeRu",
+    "iconKey": "MediascopeRu",
+    "suggestion": "- MediascopeRu.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/DIA.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/MediascopeRu/MediascopeRu.list"
+      }
+    ]
+  },
+  {
     "id": "MedicineRu",
     "title": "MedicineRu",
     "iconKey": "MedicineRu",
@@ -20692,6 +20706,20 @@
     ]
   },
   {
+    "id": "Suno",
+    "title": "Suno",
+    "iconKey": "Suno",
+    "suggestion": "- Suno.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Suno/Suno.list"
+      }
+    ]
+  },
+  {
     "id": "Supercell",
     "title": "Supercell",
     "iconKey": "Supercell",
@@ -22820,6 +22848,20 @@
     ]
   },
   {
+    "id": "V2ex",
+    "title": "V2ex",
+    "iconKey": "V2ex",
+    "suggestion": "- V2ex.list 单独使用。",
+    "icon": "https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/1024px/V2ex.png",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/V2ex/V2ex.list"
+      }
+    ]
+  },
+  {
     "id": "V2ray",
     "title": "V2ray",
     "iconKey": "V2ray",
@@ -24594,6 +24636,20 @@
       {
         "label": "复制规则集",
         "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/YYeTs/YYeTs.list"
+      }
+    ]
+  },
+  {
+    "id": "Yadro",
+    "title": "Yadro",
+    "iconKey": "Yadro",
+    "suggestion": "- Yadro.list 单独使用。",
+    "icon": "",
+    "isCombined": false,
+    "buttons": [
+      {
+        "label": "复制规则集",
+        "url": "https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/main/Rules/Shadowrocket/Yadro/Yadro.list"
       }
     ]
   },
