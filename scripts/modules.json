@@ -82,7 +82,7 @@
     "name": "🆈🅾🆄🆃🆄🅱🅴 双语油管",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/YouTubSub.module",
     "category": "module",
-    "description": "拦截 YouTube 原文字幕并实时翻译，内置五级引擎自动回退（百度API -> Edge -> 腾讯TranSmart -> Google GTX -> Google Dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。可选开启去广告与界面净化（默认关闭），去广告部分源自 Maasea/sgmodule（锁定 2ead6ff 稳定版以规避 CF Worker 播放异常）并补充新版中插广告接口拦截（Issue #110）。",
+    "description": "拦截 YouTube 原文字幕并实时翻译，内置五级引擎自动回退，支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。可选开启去广告与界面净化（默认关闭），去广告部分来自 Maasea 2ead6ff 版本以规避 CF Worker 播放异常，并补充新接口拦截（Issue #110）。",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -98,7 +98,7 @@
     "fromFMZ": false,
     "fromZirawell": false,
     "readmeIndex": 1,
-    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语油管 拦截 youtube 原文字幕并实时翻译，内置五级引擎自动回退（百度api -> edge -> 腾讯transmart -> google gtx -> google dict），支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。可选开启去广告与界面净化（默认关闭），去广告部分源自 maasea/sgmodule（锁定 2ead6ff 稳定版以规避 cf worker 播放异常）并补充新版中插广告接口拦截（issue #110）。 lowertop shadowrocket-first"
+    "_searchKeywords": "🆈🅾🆄🆃🆄🅱🅴 双语油管 拦截 youtube 原文字幕并实时翻译，内置五级引擎自动回退，支持多种显示模式、同语言跳过、15 分钟冷却记忆、短缓存去重及长视频超时保底。可选开启去广告与界面净化（默认关闭），去广告部分来自 maasea 2ead6ff 版本以规避 cf worker 播放异常，并补充新接口拦截（issue #110）。 lowertop shadowrocket-first"
   },
   {
     "name": "🆂🅿🅾🆃🅸🅵🆈 声田增强",
